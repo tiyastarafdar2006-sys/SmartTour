@@ -1,0 +1,7 @@
+Component,Name,Weight,Formulation,Theoretical Assumption
+T,Terrain,0.25,0.5 * minmax(Elevation) + 0.5 * (1 - minmax(Slope)),Higher elevation provides scenic plateau topography; lower slope ensures accessible trail navigation and structural safety.
+C,Clustering,0.15,0.5 * (1 - minmax(Distance_to_Nearest_attraction)) + 0.5 * minmax(Attraction_Score),Shorter inter-attraction distance enables regional tourist circuit clustering (inverted); higher attraction score reflects destination allure.
+I,Infrastructure,0.2,minmax(Infrastructure_Score),"Higher civic infrastructure rating (roads, amenities, power, shelter) directly enhances site operational sustainability."
+R,Accessibility,0.2,0.5 * minmax(Road_Proximity) + 0.5 * minmax(Population_Density),"Road_Proximity in raw metadata measures distance to transport corridor in km, but positively correlates (+0.318) with Infrastructure_Score; following the reference formulation, minmax(Road_Proximity) operates as an accessibility corridor proximity index. Surrounding population density serves as local service catchment."
+M,Crowdsensing,0.1,"mean(minmax(Crowd_Density(yearly)), minmax(Social_Media_Activity), minmax(Sentiment_Score))","Composite indicator of validated demand volume, digital tourist engagement, and visitor sentiment polarity."
+W,Weather comfort,0.1,"mean(1 - minmax(|Temperature - 25|), 1 - minmax(Humidity), 1 - minmax(Wind Speed))",Ideal microclimatic visitor comfort is centered at 25 deg C (deviation penalized); lower humidity and moderate wind speeds maximize outdoor amenity.

@@ -1,0 +1,50 @@
+Variant,Mode,Fold,HeldOut,Model,R2,MAE,RMSE
+original_plus_documented_external,LOSO,0,Hundru Falls,Global Mean Baseline,-0.4394524909280111,9372.678573121155,11483.187375729776
+original_plus_documented_external,LOSO,0,Hundru Falls,Simple Ridge (population + infrastructure),-0.15934924540278605,8442.962989509031,10305.544085739173
+original_plus_documented_external,LOSO,0,Hundru Falls,Linear Regression,-0.0819025541804761,8210.554526184134,9955.380340524387
+original_plus_documented_external,LOSO,0,Hundru Falls,Ridge Regression,-0.08124723887950847,8208.793044137597,9952.364865039945
+original_plus_documented_external,LOSO,0,Hundru Falls,Random Forest,0.08429735325328824,7603.564843194779,9158.851518645904
+original_plus_documented_external,LOSO,0,Hundru Falls,Extra Trees,0.08418109865574686,7525.274997236228,9159.432889033227
+original_plus_documented_external,LOSO,0,Hundru Falls,Gradient Boosting,0.05436511994664506,7632.548205254651,9307.338842699666
+original_plus_documented_external,LOSO,1,Jonha Falls,Global Mean Baseline,-0.5079810757146201,9942.746466169809,12078.044672326729
+original_plus_documented_external,LOSO,1,Jonha Falls,Simple Ridge (population + infrastructure),0.0010488583775702942,8010.350252995088,9830.391397520161
+original_plus_documented_external,LOSO,1,Jonha Falls,Linear Regression,0.006626159131246867,8012.49712111207,9802.910678772214
+original_plus_documented_external,LOSO,1,Jonha Falls,Ridge Regression,0.007077307469513183,8011.828330240162,9800.684392488722
+original_plus_documented_external,LOSO,1,Jonha Falls,Random Forest,0.07460468241643214,7854.978326770273,9461.551000873176
+original_plus_documented_external,LOSO,1,Jonha Falls,Extra Trees,0.07820295772653685,7834.407862604125,9443.138099746742
+original_plus_documented_external,LOSO,1,Jonha Falls,Gradient Boosting,0.023661717546093808,8042.533339227253,9718.491184928787
+original_plus_documented_external,LOSO,2,Lodh Waterfall,Global Mean Baseline,-26.446891624863397,35036.707057074396,35692.95857880297
+original_plus_documented_external,LOSO,2,Lodh Waterfall,Simple Ridge (population + infrastructure),-19.49813097200804,30070.56021507519,30845.591026996874
+original_plus_documented_external,LOSO,2,Lodh Waterfall,Linear Regression,-20.51821948023174,30718.171756949552,31603.78733255475
+original_plus_documented_external,LOSO,2,Lodh Waterfall,Ridge Regression,-20.51811578865149,30718.43116715341,31603.71118660315
+original_plus_documented_external,LOSO,2,Lodh Waterfall,Random Forest,-20.228611671450466,30621.55494600286,31390.393549321725
+original_plus_documented_external,LOSO,2,Lodh Waterfall,Extra Trees,-20.56424599619587,30893.23303950712,31637.568826803294
+original_plus_documented_external,LOSO,2,Lodh Waterfall,Gradient Boosting,-19.94515379812167,30380.75738188982,31180.117042388047
+original_plus_documented_external,LOSO,3,Purnapani Falls,Global Mean Baseline,-0.4561777576414028,9486.765730260075,11422.839002931974
+original_plus_documented_external,LOSO,3,Purnapani Falls,Simple Ridge (population + infrastructure),-0.18271493442761888,8713.491336039075,10294.53891322609
+original_plus_documented_external,LOSO,3,Purnapani Falls,Linear Regression,-0.191036528655961,8539.383604213646,10330.691671803332
+original_plus_documented_external,LOSO,3,Purnapani Falls,Ridge Regression,-0.18983263089821034,8536.399765171263,10325.469228713237
+original_plus_documented_external,LOSO,3,Purnapani Falls,Random Forest,-0.018224813178898902,7974.059390899932,9551.876469565867
+original_plus_documented_external,LOSO,3,Purnapani Falls,Extra Trees,-0.007825387414187146,7995.618889000289,9502.973238996965
+original_plus_documented_external,LOSO,3,Purnapani Falls,Gradient Boosting,-0.052620220345740876,7870.48028980284,9711.86671092613
+original_plus_documented_external,LOSO,4,Sita Falls,Global Mean Baseline,-0.6561740770921727,10319.896331643547,12486.692867760985
+original_plus_documented_external,LOSO,4,Sita Falls,Simple Ridge (population + infrastructure),-0.198354952909634,8779.662285807475,10621.53234275528
+original_plus_documented_external,LOSO,4,Sita Falls,Linear Regression,-0.08820777984348616,8307.072553712222,10121.627530537913
+original_plus_documented_external,LOSO,4,Sita Falls,Ridge Regression,-0.08755632225353649,8304.981195030148,10118.597411499826
+original_plus_documented_external,LOSO,4,Sita Falls,Random Forest,0.07626984638697887,7684.679692531445,9325.389892416892
+original_plus_documented_external,LOSO,4,Sita Falls,Extra Trees,0.05786823301611177,7740.876147292001,9417.81732121128
+original_plus_documented_external,LOSO,4,Sita Falls,Gradient Boosting,-0.03378288606728885,8151.807264654033,9865.272988978213
+original_plus_documented_external,LOSO,5,Tiru Falls,Global Mean Baseline,-0.5430165033571941,9421.475427922553,11484.034699460519
+original_plus_documented_external,LOSO,5,Tiru Falls,Simple Ridge (population + infrastructure),-0.1477390016397928,8026.180446589099,9904.45949845946
+original_plus_documented_external,LOSO,5,Tiru Falls,Linear Regression,0.008523518069773028,7521.934958222208,9205.564367981784
+original_plus_documented_external,LOSO,5,Tiru Falls,Ridge Regression,0.009129599542113453,7520.671904093878,9202.750294719952
+original_plus_documented_external,LOSO,5,Tiru Falls,Random Forest,0.12973636112629794,7054.405727721083,8624.513963747204
+original_plus_documented_external,LOSO,5,Tiru Falls,Extra Trees,0.1159609849040879,7061.922098105769,8692.504547295268
+original_plus_documented_external,LOSO,5,Tiru Falls,Gradient Boosting,0.023811244487891958,7537.895044284414,9134.317662746642
+original_plus_documented_external,LOSO,6,Upper Ghaghri Waterfall,Global Mean Baseline,-0.01941383687876086,3571.4069573607258,4464.26672118931
+original_plus_documented_external,LOSO,6,Upper Ghaghri Waterfall,Simple Ridge (population + infrastructure),-18.66382981317396,18037.833753549403,19606.899615594022
+original_plus_documented_external,LOSO,6,Upper Ghaghri Waterfall,Linear Regression,-46.09662069645669,29739.02650027858,30343.784485528675
+original_plus_documented_external,LOSO,6,Upper Ghaghri Waterfall,Ridge Regression,-46.057364437571124,29726.452403959705,30331.135682219447
+original_plus_documented_external,LOSO,6,Upper Ghaghri Waterfall,Random Forest,-45.28985169262278,29679.311305284333,30082.76607258604
+original_plus_documented_external,LOSO,6,Upper Ghaghri Waterfall,Extra Trees,-45.791538846578135,29826.31358979334,30245.34453076457
+original_plus_documented_external,LOSO,6,Upper Ghaghri Waterfall,Gradient Boosting,-45.11730096484172,29525.165477635488,30026.645245289466

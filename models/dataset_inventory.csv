@@ -1,0 +1,90 @@
+filename,path,extension,rows,columns,numeric_columns_count,categorical_columns_count,missing_values,duplicate_rows,target_like_columns,date_columns,geographical_columns,tourism_related_columns
+added_waterfalls_metadata.csv,added_waterfalls_metadata.csv,.csv,5,6,4,2,3,0,Official_footfall_per_year,Official_footfall_per_year,Name; Latitude; Longitude; Elevation_reference_m,Official_footfall_per_year
+augmented_jharkhand_falls.csv,augmented_jharkhand_falls.csv,.csv,2010,15,13,2,0,0,Population_Density; Crowd_Density(yearly),Crowd_Density(yearly); Sentiment_Score,Name; Elevation; Slope; Population_Density,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score
+augmented_sites_metadata.csv,augmented_sites_metadata.csv,.csv,10,12,7,5,0,0,STP_Score; Official_Documented_Footfall,None,Site_ID; Name; District; Latitude; Longitude; Elevation_m,Official_Documented_Footfall
+SmartTour_Jharkhand_Final_Results.xlsx,SmartTour_Jharkhand_Final_Results.xlsx,.xlsx,21,6,0,6,51,1,None,None,Unnamed: 1; Unnamed: 2; Unnamed: 3; Unnamed: 4; Unnamed: 5,SmartTour: Sustainable Tourism Supply Chain Design Framework
+SmartTour_SC_Analysis.xlsx,SmartTour_SC_Analysis.xlsx,.xlsx,27,7,0,7,62,1,None,None,Unnamed: 1; Unnamed: 2; Unnamed: 3; Unnamed: 4; Unnamed: 5; Unnamed: 6,SmartTour: Sustainable Tourism Supply Chain Design Framework
+original_1005_data_records.csv,original_1005_data_records.csv,.csv,1005,14,13,1,0,0,Population_Density; Crowd_Density(yearly),Crowd_Density(yearly); Sentiment_Score,Name; Elevation; Slope; Population_Density,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score
+all_records.csv,data/processed/all_records.csv,.csv,2010,15,13,2,0,0,Population_Density; Crowd_Density(yearly),Crowd_Density(yearly); Sentiment_Score,Name; Elevation; Slope; Population_Density,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score
+original_only.csv,data/processed/original_only.csv,.csv,1005,15,13,2,0,0,Population_Density; Crowd_Density(yearly),Crowd_Density(yearly); Sentiment_Score,Name; Elevation; Slope; Population_Density,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score
+original_plus_documented_external.csv,data/processed/original_plus_documented_external.csv,.csv,1407,15,13,2,0,0,Population_Density; Crowd_Density(yearly),Crowd_Density(yearly); Sentiment_Score,Name; Elevation; Slope; Population_Density,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score
+provenance_by_site.csv,data/processed/provenance_by_site.csv,.csv,10,8,7,1,0,0,None,None,Name,None
+augmented_jharkhand_falls_feature_mapping.json,models/augmented_jharkhand_falls_feature_mapping.json,.json,14,3,0,3,0,0,None,None,dataset_filename,None
+cross_dataset_generalization.csv,models/cross_dataset_generalization.csv,.csv,20,11,8,3,0,0,None,None,Held_Out_Sites,None
+dataset_classification.csv,models/dataset_classification.csv,.csv,89,6,1,5,0,0,None,None,None,None
+dataset_inventory.csv,models/dataset_inventory.csv,.csv,89,13,6,7,256,0,numeric_columns_count; categorical_columns_count,date_columns,filename; tourism_related_columns,tourism_related_columns
+dataset_profiles.json,models/dataset_profiles.json,.json,8,88,0,88,0,0,T13_stp_vs_demand_correlation.csv; T2_stp_components.csv; T9_persite_stp_comparison.csv; stp_config.json; demand_by_variant.csv; footfall_by_site_provenance.csv; stp_actual_vs_predicted_seed0.csv; stp_evaluation_metrics.csv; stp_rank_robustness.csv; stp_sourcefile_correlation_matrix.csv; stp_vs_footfall_corr.csv,None,augmented_sites_metadata.csv; provenance_by_site.csv; unseen_site_generalization.csv; E8_circularity_feature_group_ablation.csv; T11_site_component_breakdown.csv; T12_crowd_kmeans_ablation.csv; T12_crowd_leave_site_out.csv; T13_stp_vs_demand_correlation.csv; T4_e2_leave_site_out_results.csv; T5d_kmeans_contingency_site_name.csv; T6_e4_kmeans_ablation.csv; T9_persite_stp_comparison.csv; footfall_by_site_provenance.csv; kmeans_ablation.csv; kmeans_cluster_sites_current.csv; loso_per_site.csv; site_only_baseline.csv; source_feature_target_correlations.csv; stp_sourcefile_correlation_matrix.csv,added_waterfalls_metadata.csv; augmented_jharkhand_falls.csv; SmartTour_Jharkhand_Final_Results.xlsx; SmartTour_SC_Analysis.xlsx; augmented_jharkhand_falls_feature_mapping.json; pipeline_nn_training_history_waterfall.csv; tourism_schema.json; waterfall_k_selection.csv; combined_tourism_dataset.csv; waterfall_standardized.csv; footfall_by_site_provenance.csv; stp_vs_footfall_corr.csv
+pipeline_nn_training_history_waterfall.csv,models/pipeline_nn_training_history_waterfall.csv,.csv,40,5,5,0,0,0,None,None,None,None
+tourism_schema.json,models/tourism_schema.json,.json,20,4,1,3,0,0,None,None,schema_name,None
+unseen_site_generalization.csv,models/unseen_site_generalization.csv,.csv,6,7,5,2,0,0,None,None,None,None
+waterfall_k_selection.csv,models/waterfall_k_selection.csv,.csv,5,11,10,1,0,0,None,None,None,None
+E7_data_origin_robustness.csv,paper_outputs/tables/E7_data_origin_robustness.csv,.csv,4,9,8,1,0,0,None,None,None,None
+E8_circularity_feature_group_ablation.csv,paper_outputs/tables/E8_circularity_feature_group_ablation.csv,.csv,7,6,4,2,1,0,Remaining_Features_Count,None,Ablation_Group,None
+E9_component_importance_summary.csv,paper_outputs/tables/E9_component_importance_summary.csv,.csv,6,3,2,1,0,0,None,None,None,None
+E9_feature_importance.csv,paper_outputs/tables/E9_feature_importance.csv,.csv,13,5,3,2,0,0,None,None,None,None
+T10_road_proximity_direction_comparison.csv,paper_outputs/tables/T10_road_proximity_direction_comparison.csv,.csv,10,9,7,2,0,0,STP (As-Is); STP (Inverted); Delta STP,None,Waterfall Site,Waterfall Site
+T11_site_component_breakdown.csv,paper_outputs/tables/T11_site_component_breakdown.csv,.csv,10,11,8,3,0,0,Composite STP; STP Class,None,Waterfall Site; Composite STP,Waterfall Site; I (Infrastructure)
+T12_crowd_kmeans_ablation.csv,paper_outputs/tables/T12_crowd_kmeans_ablation.csv,.csv,7,10,8,2,7,0,None,None,None,None
+T12_crowd_leave_site_out.csv,paper_outputs/tables/T12_crowd_leave_site_out.csv,.csv,9,9,8,1,0,0,None,None,None,None
+T12_crowd_prediction_benchmark.csv,paper_outputs/tables/T12_crowd_prediction_benchmark.csv,.csv,16,14,9,5,0,0,None,None,None,None
+T13_stp_vs_demand_correlation.csv,paper_outputs/tables/T13_stp_vs_demand_correlation.csv,.csv,10,8,6,2,0,0,Mean STP; Annual Footfall; STP Priority Rank; Footfall Popularity Rank,None,Waterfall Site,Waterfall Site; Annual Footfall; Infrastructure Score; Footfall Popularity Rank
+T1_dataset_summary.csv,paper_outputs/tables/T1_dataset_summary.csv,.csv,10,7,5,2,0,0,Annual Footfall; Record Count,None,Waterfall Site; Elevation (m); Slope (deg),Waterfall Site; Annual Footfall
+T2_stp_components.csv,paper_outputs/tables/T2_stp_components.csv,.csv,6,5,1,4,0,0,None,None,Name; Formulation,None
+T3_e1_random_split_results.csv,paper_outputs/tables/T3_e1_random_split_results.csv,.csv,18,14,9,5,0,0,None,None,None,None
+T4_e2_leave_site_out_results.csv,paper_outputs/tables/T4_e2_leave_site_out_results.csv,.csv,15,14,11,3,0,0,None,None,None,None
+T5b_forecast_error_injection.csv,paper_outputs/tables/T5b_forecast_error_injection.csv,.csv,10,8,7,1,0,0,Mean_STP; Delta_Mean_STP,None,Site_Spearman_rho; Site_Kendall_tau,None
+T5c_kmeans_contingency_data_origin.csv,paper_outputs/tables/T5c_kmeans_contingency_data_origin.csv,.csv,2,4,3,1,0,0,None,None,None,None
+T5d_kmeans_contingency_site_name.csv,paper_outputs/tables/T5d_kmeans_contingency_site_name.csv,.csv,2,11,10,1,0,0,None,None,None,Dassam Falls; Hundru Falls; Jonha Falls; Lodh Waterfall; Panchghagh Falls; Perwaghagh Falls; Purnapani Falls; Sita Falls; Tiru Falls; Upper Ghaghri Waterfall
+T5_e3_forecast_then_score.csv,paper_outputs/tables/T5_e3_forecast_then_score.csv,.csv,5,10,9,1,0,0,Demand_Model; STP_hat_R2; STP_hat_MAE; STP_hat_RMSE,None,Site_Spearman_rho; Site_Kendall_tau,None
+T6_e4_kmeans_ablation.csv,paper_outputs/tables/T6_e4_kmeans_ablation.csv,.csv,8,12,10,2,8,0,None,None,None,None
+T7_e6_weight_sensitivity.csv,paper_outputs/tables/T7_e6_weight_sensitivity.csv,.csv,13,6,4,2,0,0,Mean_STP; STP_Delta,None,Site_Spearman_rho,None
+T8_classification_metrics.csv,paper_outputs/tables/T8_classification_metrics.csv,.csv,2,6,3,3,0,0,Low_Count; Moderate_Count; High_Count,None,None,None
+T9_persite_stp_comparison.csv,paper_outputs/tables/T9_persite_stp_comparison.csv,.csv,10,11,7,4,0,0,STP_Actual; STP_Pred,None,Site_Name,None
+stp_config.json,paper_stp/stp_config.json,.json,28,8,3,5,134,0,None,None,None,None
+combined_tourism_dataset.csv,processed_data/combined_tourism_dataset.csv,.csv,2010,18,13,5,0,0,Population_Density; Crowd_Density(yearly),Crowd_Density(yearly); Sentiment_Score,Name; Elevation; Slope; Population_Density; source_location,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score; tourism_type
+waterfall_standardized.csv,processed_data/waterfall_standardized.csv,.csv,2010,15,13,2,0,0,Population_Density; Crowd_Density(yearly),Crowd_Density(yearly); Sentiment_Score,Name; Elevation; Slope; Population_Density,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score
+demand_by_variant.csv,results/demand_by_variant.csv,.csv,22,15,12,3,76,0,None,None,None,None
+duplicates_report.csv,results/duplicates_report.csv,.csv,10,7,6,1,0,0,None,None,Site,None
+evaluation_protocol.json,results/evaluation_protocol.json,.json,10,5,1,4,0,0,None,None,None,None
+feature_importance.csv,results/feature_importance.csv,.csv,12,5,4,1,0,0,None,None,None,None
+footfall_by_site_provenance.csv,results/footfall_by_site_provenance.csv,.csv,10,5,3,2,0,0,Mean_Footfall; SD_Footfall; Record_Count,None,Name,Mean_Footfall; SD_Footfall
+hyperparameters.csv,results/hyperparameters.csv,.csv,7,3,0,3,0,0,None,None,None,None
+kmeans_ablation.csv,results/kmeans_ablation.csv,.csv,1,7,3,4,3,0,None,None,Ablation,None
+kmeans_cluster_provenance_current.csv,results/kmeans_cluster_provenance_current.csv,.csv,2,4,4,0,0,0,None,None,None,None
+kmeans_cluster_sites_current.csv,results/kmeans_cluster_sites_current.csv,.csv,2,11,11,0,0,0,None,None,None,Dassam Falls; Hundru Falls; Jonha Falls; Lodh Waterfall; Panchghagh Falls; Perwaghagh Falls; Purnapani Falls; Sita Falls; Tiru Falls; Upper Ghaghri Waterfall
+kmeans_cluster_summary_current.csv,results/kmeans_cluster_summary_current.csv,.csv,2,3,3,0,0,0,None,None,None,None
+kmeans_selection_current.csv,results/kmeans_selection_current.csv,.csv,5,3,3,0,0,0,None,None,None,None
+loso_ci.csv,results/loso_ci.csv,.csv,21,15,12,3,0,0,None,None,None,None
+loso_folds_all_records.csv,results/loso_folds_all_records.csv,.csv,70,8,4,4,0,0,None,None,None,None
+loso_folds_original_only.csv,results/loso_folds_original_only.csv,.csv,35,8,4,4,0,0,None,None,None,None
+loso_folds_original_plus_documented_external.csv,results/loso_folds_original_plus_documented_external.csv,.csv,49,8,4,4,0,0,None,None,None,None
+loso_metrics.csv,results/loso_metrics.csv,.csv,21,9,6,3,42,0,None,None,None,None
+loso_per_site.csv,results/loso_per_site.csv,.csv,35,8,4,4,0,0,None,None,None,None
+loso_predictions_all_records.csv,results/loso_predictions_all_records.csv,.csv,14070,8,3,5,0,0,None,None,Name,None
+loso_predictions_original_only.csv,results/loso_predictions_original_only.csv,.csv,7035,8,3,5,0,0,None,None,Name,None
+loso_predictions_original_plus_documented_external.csv,results/loso_predictions_original_plus_documented_external.csv,.csv,9849,8,3,5,0,0,None,None,Name,None
+lotso_ci.csv,results/lotso_ci.csv,.csv,21,9,6,3,42,0,None,None,None,None
+lotso_folds_all_records.csv,results/lotso_folds_all_records.csv,.csv,315,8,4,4,0,0,None,None,None,None
+lotso_folds_original_only.csv,results/lotso_folds_original_only.csv,.csv,70,8,4,4,0,0,None,None,None,None
+lotso_folds_original_plus_documented_external.csv,results/lotso_folds_original_plus_documented_external.csv,.csv,147,8,4,4,0,0,None,None,None,None
+lotso_metrics.csv,results/lotso_metrics.csv,.csv,21,9,6,3,42,0,None,None,None,None
+ltso_ci.csv,results/ltso_ci.csv,.csv,21,15,12,3,0,0,None,None,None,None
+ltso_metrics.csv,results/ltso_metrics.csv,.csv,7,9,6,3,14,0,None,None,None,None
+ltso_predictions_all_records.csv,results/ltso_predictions_all_records.csv,.csv,126630,8,3,5,0,0,None,None,Name,None
+ltso_predictions_original_only.csv,results/ltso_predictions_original_only.csv,.csv,28140,8,3,5,0,0,None,None,Name,None
+ltso_predictions_original_plus_documented_external.csv,results/ltso_predictions_original_plus_documented_external.csv,.csv,59094,8,3,5,0,0,None,None,Name,None
+main_table.csv,results/main_table.csv,.csv,22,15,12,3,76,0,None,None,None,None
+metric_data_matrix.csv,results/metric_data_matrix.csv,.csv,42,6,3,3,0,0,None,None,None,None
+provenance_by_site.csv,results/provenance_by_site.csv,.csv,10,8,7,1,0,0,None,None,Name,None
+random_split_metrics.csv,results/random_split_metrics.csv,.csv,24,9,6,3,0,0,None,None,None,None
+random_split_predictions.csv,results/random_split_predictions.csv,.csv,72160,7,3,4,0,0,None,None,Name,None
+site_only_baseline.csv,results/site_only_baseline.csv,.csv,1,3,1,2,0,0,None,None,None,None
+source_data_forensics.csv,results/source_data_forensics.csv,.csv,6,13,12,1,0,0,None,None,Site,None
+source_feature_target_correlations.csv,results/source_feature_target_correlations.csv,.csv,60,3,1,2,0,0,None,None,Site; Correlation_with_target,None
+stp_actual_vs_predicted_seed0.csv,results/stp_actual_vs_predicted_seed0.csv,.csv,205,4,2,2,0,0,STP_Actual; STP_Predicted,None,Name,None
+stp_evaluation_metrics.csv,results/stp_evaluation_metrics.csv,.csv,7,7,6,1,0,0,None,None,None,None
+stp_rank_robustness.csv,results/stp_rank_robustness.csv,.csv,30,15,13,2,0,0,Reference_STP,None,Site,None
+stp_sourcefile_correlation_matrix.csv,results/stp_sourcefile_correlation_matrix.csv,.csv,14,15,14,1,0,0,Population_Density; Crowd_Density(yearly); STP,Sentiment_Score; Crowd_Density(yearly),Unnamed: 0; Elevation; Slope; Population_Density,Attraction_Score; Distance_to_Nearest_attraction; Infrastructure_Score; Social_Media_Activity; Sentiment_Score
+stp_vs_footfall_corr.csv,results/stp_vs_footfall_corr.csv,.csv,3,12,10,2,0,0,None,None,n_sites,None
+tidy_metrics.csv,results/tidy_metrics.csv,.csv,260,9,5,4,0,0,None,None,None,None
+variance_decomposition.csv,results/variance_decomposition.csv,.csv,5,7,6,1,0,0,None,None,n_sites; Between_site_variance_eta2; Within_site_variance_share,None

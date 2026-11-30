@@ -1,0 +1,81 @@
+{
+  "reference_paper": "Bhattacharjee, Sarkar, De (2026), SmartTour, Information Technology & Tourism 28:24",
+  "weights": {
+    "T": 0.25,
+    "C": 0.15,
+    "I": 0.20,
+    "R": 0.20,
+    "M": 0.10,
+    "W": 0.10
+  },
+  "weight_sum": 1.0,
+  "component_definitions": {
+    "T": {
+      "name": "Terrain",
+      "formula": "0.5 * minmax(Elevation) + 0.5 * (1 - minmax(Slope))",
+      "sub_features": ["Elevation", "Slope"],
+      "assumption": "Higher elevation provides scenic plateau topography; lower slope ensures accessible trail navigation and structural safety."
+    },
+    "C": {
+      "name": "Clustering",
+      "formula": "0.5 * (1 - minmax(Distance_to_Nearest_attraction)) + 0.5 * minmax(Attraction_Score)",
+      "sub_features": ["Distance_to_Nearest_attraction", "Attraction_Score"],
+      "assumption": "Shorter inter-attraction distance enables regional tourist circuit clustering (inverted); higher attraction score reflects destination allure."
+    },
+    "I": {
+      "name": "Infrastructure",
+      "formula": "minmax(Infrastructure_Score)",
+      "sub_features": ["Infrastructure_Score"],
+      "assumption": "Higher civic infrastructure rating (roads, amenities, power, shelter) directly enhances site operational sustainability."
+    },
+    "R": {
+      "name": "Accessibility",
+      "formula": "0.5 * minmax(Road_Proximity) + 0.5 * minmax(Population_Density)",
+      "sub_features": ["Road_Proximity", "Population_Density"],
+      "assumption": "Road_Proximity in raw metadata measures distance to transport corridor in km, but positively correlates (+0.318) with Infrastructure_Score; following the reference formulation, minmax(Road_Proximity) operates as an accessibility corridor proximity index. Surrounding population density serves as local service catchment."
+    },
+    "M": {
+      "name": "Crowdsensing",
+      "formula": "mean(minmax(Crowd_Density(yearly)), minmax(Social_Media_Activity), minmax(Sentiment_Score))",
+      "sub_features": ["Crowd_Density(yearly)", "Social_Media_Activity", "Sentiment_Score"],
+      "assumption": "Composite indicator of validated demand volume, digital tourist engagement, and visitor sentiment polarity."
+    },
+    "W": {
+      "name": "Weather comfort",
+      "formula": "mean(1 - minmax(|Temperature - 25|), 1 - minmax(Humidity), 1 - minmax(Wind Speed))",
+      "sub_features": ["Temperature", "Humidity", "Wind Speed"],
+      "assumption": "Ideal microclimatic visitor comfort is centered at 25 deg C (deviation penalized); lower humidity and moderate wind speeds maximize outdoor amenity."
+    }
+  },
+  "feature_directions": {
+    "Elevation": "higher_better",
+    "Slope": "lower_better",
+    "Distance_to_Nearest_attraction": "lower_better (inverted: 1 - minmax)",
+    "Attraction_Score": "higher_better",
+    "Infrastructure_Score": "higher_better",
+    "Road_Proximity": "higher_better (corridor proximity score)",
+    "Population_Density": "higher_better",
+    "Crowd_Density(yearly)": "higher_better",
+    "Social_Media_Activity": "higher_better",
+    "Sentiment_Score": "higher_better",
+    "Temperature_comfort_target": 25.0,
+    "Humidity": "lower_better (inverted: 1 - minmax)",
+    "Wind Speed": "lower_better (inverted: 1 - minmax)"
+  },
+  "classification_thresholds": {
+    "low_cutoff": 0.33,
+    "high_cutoff": 0.66,
+    "class_labels": ["Low", "Moderate", "High"]
+  },
+  "road_proximity_config": {
+    "primary_direction": "as_is",
+    "invert_road_proximity": false,
+    "rationale": "Road_Proximity positively correlates (+0.318) with Infrastructure_Score in augmented_jharkhand_falls.csv. Developed tourist hubs (Dassam=13.28 km, Panchghagh=12.03 km) have higher values than isolated sites (Lodh=6.55 km). Following reference paper Table 4, as_is (minmax) is the primary choice, while inverted (1 - minmax) is provided in sensitivity Table T10."
+  },
+  "normalization_rules": {
+    "fit_on_train_only": true,
+    "clip_test_to_unit_interval": true,
+    "normalize_components_to_unit_interval": true
+  }
+}
+

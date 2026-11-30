@@ -1,0 +1,8 @@
+Ablation_Group,Dropped_Features,Remaining_Features_Count,Random_Forest_R2,R2_Drop,Random_Forest_MAE
+Full Feature Set (All 13),None,13,0.8256146228397155,0.0,0.020798520012329697
+"Leave Out T (Elevation, Slope)","Elevation, Slope",11,0.6734025736594682,0.15221204918024733,0.029643869303298608
+"Leave Out C (Dist_Nearest, Attraction_Score)","Distance_to_Nearest_attraction, Attraction_Score",11,0.7911793221750342,0.03443530066468137,0.023337569940580685
+Leave Out I (Infrastructure_Score),Infrastructure_Score,12,0.7440434908279445,0.08157113201177102,0.025784987259605287
+"Leave Out R (Road_Proximity, Pop_Density)","Road_Proximity, Population_Density",11,0.706214273195602,0.1194003496441135,0.026996428828924314
+"Leave Out M (Crowd, Social_Media, Sentiment)","Crowd_Density(yearly), Social_Media_Activity, Sentiment_Score",10,0.8295999134695153,-0.003985290629799798,0.020684670204829073
+"Leave Out W (Temp, Humidity, Wind Speed)","Temperature, Humidity, Wind Speed",10,0.8197082249129358,0.005906397926779716,0.021323891820704082

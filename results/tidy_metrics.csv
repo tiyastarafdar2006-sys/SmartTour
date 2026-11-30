@@ -1,0 +1,261 @@
+model,protocol,variant,metric,value,ci_lo,ci_hi,n_boot_valid,n_boot_skipped
+Extra Trees,random_split,original_only,pooled_r2,0.0596408940219917,-0.022361640287134776,0.14164342833111818,10,0
+Extra Trees,random_split,original_only,mae,7551.757210951873,6521.783897252887,8581.730524650859,10,0
+Extra Trees,random_split,original_only,rmse,9208.514185112956,8220.954512739423,10196.073857486488,10,0
+Extra Trees,random_split,original_only,per_fold_mean_r2,0.0596408940219917,-0.022361640287134776,0.14164342833111818,10,0
+Extra Trees,random_split,original_only,per_fold_sd_r2,0.041838027708738,0.0,0.041838027708738,10,0
+Global Mean Baseline,random_split,original_only,pooled_r2,-0.007312845471299,-0.022936386507363387,0.008310695564765387,10,0
+Global Mean Baseline,random_split,original_only,mae,7928.141932084567,7019.824967551903,8836.45889661723,10,0
+Global Mean Baseline,random_split,original_only,rmse,9528.840719677626,8799.07014723738,10258.611292117872,10,0
+Global Mean Baseline,random_split,original_only,per_fold_mean_r2,-0.007312845471299,-0.022936386507363387,0.008310695564765387,10,0
+Global Mean Baseline,random_split,original_only,per_fold_sd_r2,0.0079711944061553,0.0,0.0079711944061553,10,0
+Gradient Boosting,random_split,original_only,pooled_r2,-0.0030676319542437,-0.10605376070624618,0.09991849679775879,10,0
+Gradient Boosting,random_split,original_only,mae,7780.731171868967,6754.409331407238,8807.053012330696,10,0
+Gradient Boosting,random_split,original_only,rmse,9508.223510488468,8529.370813962985,10487.07620701395,10,0
+Gradient Boosting,random_split,original_only,per_fold_mean_r2,-0.0030676319542437,-0.10605376070624618,0.09991849679775879,10,0
+Gradient Boosting,random_split,original_only,per_fold_sd_r2,0.0525439432408176,0.0,0.0525439432408176,10,0
+Linear Regression,random_split,original_only,pooled_r2,0.0886964241164006,0.048690969857995266,0.12870187837480593,10,0
+Linear Regression,random_split,original_only,mae,7444.338192386698,6529.4502557158285,8359.226129057568,10,0
+Linear Regression,random_split,original_only,rmse,9065.031935534864,8232.535003191895,9897.528867877832,10,0
+Linear Regression,random_split,original_only,per_fold_mean_r2,0.0886964241164006,0.048690969857995266,0.12870187837480593,10,0
+Linear Regression,random_split,original_only,per_fold_sd_r2,0.0204109460502068,0.0,0.0204109460502068,10,0
+Random Forest,random_split,original_only,pooled_r2,0.0777666092515102,-0.009666696662027074,0.16519991516504748,10,0
+Random Forest,random_split,original_only,mae,7479.917403269641,6473.642591738089,8486.192214801193,10,0
+Random Forest,random_split,original_only,rmse,9118.730331855611,8136.271324763531,10101.189338947692,10,0
+Random Forest,random_split,original_only,per_fold_mean_r2,0.0777666092515102,-0.009666696662027074,0.16519991516504748,10,0
+Random Forest,random_split,original_only,per_fold_sd_r2,0.0446088295477231,0.0,0.0446088295477231,10,0
+Ridge Regression,random_split,original_only,pooled_r2,0.088747545245657,0.04874858623048865,0.12874650426082535,10,0
+Ridge Regression,random_split,original_only,mae,7444.348998012681,6529.202969279129,8359.495026746232,10,0
+Ridge Regression,random_split,original_only,rmse,9064.783691984783,8232.045347072144,9897.522036897422,10,0
+Ridge Regression,random_split,original_only,per_fold_mean_r2,0.088747545245657,0.04874858623048865,0.12874650426082535,10,0
+Ridge Regression,random_split,original_only,per_fold_sd_r2,0.0204076321505961,0.0,0.0204076321505961,10,0
+Simple Ridge (population + infrastructure),random_split,original_only,pooled_r2,0.0054843443275214,-0.032401182534563824,0.043369871189606626,10,0
+Simple Ridge (population + infrastructure),random_split,original_only,mae,7858.075563794626,6868.6931156499195,8847.458011939332,10,0
+Simple Ridge (population + infrastructure),random_split,original_only,rmse,9469.281884211186,8647.026969809518,10291.536798612855,10,0
+Simple Ridge (population + infrastructure),random_split,original_only,per_fold_mean_r2,0.0054843443275214,-0.032401182534563824,0.043369871189606626,10,0
+Simple Ridge (population + infrastructure),random_split,original_only,per_fold_sd_r2,0.0193293504398394,0.0,0.0193293504398394,10,0
+Site Mean Baseline,random_split,original_only,pooled_r2,-0.0161444797235789,-0.029948324795871367,-0.0023406346512864374,10,0
+Site Mean Baseline,random_split,original_only,mae,7964.054808103628,7074.113695591192,8853.995920616064,10,0
+Site Mean Baseline,random_split,original_only,rmse,9570.198841024703,8856.641165975896,10283.75651607351,10,0
+Site Mean Baseline,random_split,original_only,per_fold_mean_r2,-0.0161444797235789,-0.029948324795871367,-0.0023406346512864374,10,0
+Site Mean Baseline,random_split,original_only,per_fold_sd_r2,0.0070427780981084,0.0,0.0070427780981084,10,0
+Extra Trees,random_split,original_plus_documented_external,pooled_r2,0.5529678989770799,0.5018454851466269,0.6040903128075329,10,0
+Extra Trees,random_split,original_plus_documented_external,mae,7922.575648455434,7542.982291185803,8302.169005725065,10,0
+Extra Trees,random_split,original_plus_documented_external,rmse,9996.400974815751,9700.880215600942,10291.92173403056,10,0
+Extra Trees,random_split,original_plus_documented_external,per_fold_mean_r2,0.5529678989770799,0.5018454851466269,0.6040903128075329,10,0
+Extra Trees,random_split,original_plus_documented_external,per_fold_sd_r2,0.0260828641992107,0.0,0.0260828641992107,10,0
+Global Mean Baseline,random_split,original_plus_documented_external,pooled_r2,-0.0005439424348554,-0.0032243764713032878,0.002136491601592488,10,0
+Global Mean Baseline,random_split,original_plus_documented_external,mae,11301.03305655294,10648.345194532583,11953.720918573297,10,0
+Global Mean Baseline,random_split,original_plus_documented_external,rmse,14968.081105561996,14302.872632725313,15633.289578398679,10,0
+Global Mean Baseline,random_split,original_plus_documented_external,per_fold_mean_r2,-0.0005439424348554,-0.0032243764713032878,0.002136491601592488,10,0
+Global Mean Baseline,random_split,original_plus_documented_external,per_fold_sd_r2,0.0013675683859428,0.0,0.0013675683859428,10,0
+Gradient Boosting,random_split,original_plus_documented_external,pooled_r2,0.506701188066167,0.4445050788105589,0.5688972973217752,10,0
+Gradient Boosting,random_split,original_plus_documented_external,mae,8254.985950576158,7910.066965557003,8599.904935595314,10,0
+Gradient Boosting,random_split,original_plus_documented_external,rmse,10498.7853864709,10207.769810542082,10789.800962399717,10,0
+Gradient Boosting,random_split,original_plus_documented_external,per_fold_mean_r2,0.506701188066167,0.4445050788105589,0.5688972973217752,10,0
+Gradient Boosting,random_split,original_plus_documented_external,per_fold_sd_r2,0.0317327088038817,0.0,0.0317327088038817,10,0
+Linear Regression,random_split,original_plus_documented_external,pooled_r2,0.4132386732600671,0.3689714039994308,0.45750594252070337,10,0
+Linear Regression,random_split,original_plus_documented_external,mae,9464.475731273182,8920.639680018747,10008.311782527617,10,0
+Linear Regression,random_split,original_plus_documented_external,rmse,11458.227705187011,10987.914783250464,11928.540627123559,10,0
+Linear Regression,random_split,original_plus_documented_external,per_fold_mean_r2,0.4132386732600671,0.3689714039994308,0.45750594252070337,10,0
+Linear Regression,random_split,original_plus_documented_external,per_fold_sd_r2,0.0225853414595083,0.0,0.0225853414595083,10,0
+Random Forest,random_split,original_plus_documented_external,pooled_r2,0.5358837869458619,0.4659257297495148,0.6058418441422091,10,0
+Random Forest,random_split,original_plus_documented_external,mae,7996.751231472907,7751.103588517441,8242.398874428374,10,0
+Random Forest,random_split,original_plus_documented_external,rmse,10181.57889044312,9696.448824969539,10666.7089559167,10,0
+Random Forest,random_split,original_plus_documented_external,per_fold_mean_r2,0.5358837869458619,0.4659257297495148,0.6058418441422091,10,0
+Random Forest,random_split,original_plus_documented_external,per_fold_sd_r2,0.0356928863246669,0.0,0.0356928863246669,10,0
+Ridge Regression,random_split,original_plus_documented_external,pooled_r2,0.413291657690621,0.3690337355101804,0.45754957987106154,10,0
+Ridge Regression,random_split,original_plus_documented_external,mae,9464.641675155774,8921.149338376294,10008.134011935254,10,0
+Ridge Regression,random_split,original_plus_documented_external,rmse,11457.711102650155,10987.44772190912,11927.97448339119,10,0
+Ridge Regression,random_split,original_plus_documented_external,per_fold_mean_r2,0.413291657690621,0.3690337355101804,0.45754957987106154,10,0
+Ridge Regression,random_split,original_plus_documented_external,per_fold_sd_r2,0.0225805725410411,0.0,0.0225805725410411,10,0
+Simple Ridge (population + infrastructure),random_split,original_plus_documented_external,pooled_r2,0.3781967531145819,0.3448470001316598,0.411546506097504,10,0
+Simple Ridge (population + infrastructure),random_split,original_plus_documented_external,mae,9779.076610735196,9037.41750693725,10520.73571453314,10,0
+Simple Ridge (population + infrastructure),random_split,original_plus_documented_external,rmse,11798.680111098893,11196.450127772232,12400.910094425553,10,0
+Simple Ridge (population + infrastructure),random_split,original_plus_documented_external,per_fold_mean_r2,0.3781967531145819,0.3448470001316598,0.411546506097504,10,0
+Simple Ridge (population + infrastructure),random_split,original_plus_documented_external,per_fold_sd_r2,0.0170151800933276,0.0,0.0170151800933276,10,0
+Site Mean Baseline,random_split,original_plus_documented_external,pooled_r2,0.6703493892041992,0.6467683788982714,0.6939303995101269,10,0
+Site Mean Baseline,random_split,original_plus_documented_external,mae,6877.5849338806365,6434.969841748305,7320.200026012968,10,0
+Site Mean Baseline,random_split,original_plus_documented_external,rmse,8590.194032000816,8110.493789736815,9069.894274264818,10,0
+Site Mean Baseline,random_split,original_plus_documented_external,per_fold_mean_r2,0.6703493892041992,0.6467683788982714,0.6939303995101269,10,0
+Site Mean Baseline,random_split,original_plus_documented_external,per_fold_sd_r2,0.012031127707106,0.0,0.012031127707106,10,0
+Extra Trees,random_split,all_records,pooled_r2,0.5348762819454357,0.48554190811552494,0.5842106557753464,10,0
+Extra Trees,random_split,all_records,mae,7908.173001701769,7395.811103864412,8420.534899539127,10,0
+Extra Trees,random_split,all_records,rmse,9684.155464036665,9182.83801568887,10185.472912384459,10,0
+Extra Trees,random_split,all_records,per_fold_mean_r2,0.5348762819454357,0.48554190811552494,0.5842106557753464,10,0
+Extra Trees,random_split,all_records,per_fold_sd_r2,0.0251705988928116,0.0,0.0251705988928116,10,0
+Global Mean Baseline,random_split,all_records,pooled_r2,-0.0019492157771274,-0.009110999215142229,0.005212567660887428,10,0
+Global Mean Baseline,random_split,all_records,mae,10632.996564004226,10114.01258240313,11151.980545605324,10,0
+Global Mean Baseline,random_split,all_records,rmse,14221.32741769703,13597.639703046574,14845.015132347486,10,0
+Global Mean Baseline,random_split,all_records,per_fold_mean_r2,-0.0019492157771274,-0.009110999215142229,0.005212567660887428,10,0
+Global Mean Baseline,random_split,all_records,per_fold_sd_r2,0.0036539711418443,0.0,0.0036539711418443,10,0
+Gradient Boosting,random_split,all_records,pooled_r2,0.4832431919332836,0.44071319885772886,0.5257731850088383,10,0
+Gradient Boosting,random_split,all_records,mae,8187.218941806076,7813.29683245453,8561.141051157621,10,0
+Gradient Boosting,random_split,all_records,rmse,10208.815566801448,9799.561411952316,10618.06972165058,10,0
+Gradient Boosting,random_split,all_records,per_fold_mean_r2,0.4832431919332836,0.44071319885772886,0.5257731850088383,10,0
+Gradient Boosting,random_split,all_records,per_fold_sd_r2,0.0216989760589565,0.0,0.0216989760589565,10,0
+Linear Regression,random_split,all_records,pooled_r2,0.3382611427238126,0.2901814038947386,0.38634088155288654,10,0
+Linear Regression,random_split,all_records,mae,9451.995019274156,9116.479069762281,9787.510968786031,10,0
+Linear Regression,random_split,all_records,rmse,11553.158861095892,11121.504235649169,11984.813486542615,10,0
+Linear Regression,random_split,all_records,per_fold_mean_r2,0.3382611427238126,0.2901814038947386,0.38634088155288654,10,0
+Linear Regression,random_split,all_records,per_fold_sd_r2,0.0245304789944255,0.0,0.0245304789944255,10,0
+Random Forest,random_split,all_records,pooled_r2,0.524015409526443,0.4679511225747589,0.5800796964781271,10,0
+Random Forest,random_split,all_records,mae,7834.5326113073725,7330.200885396353,8338.86433721839,10,0
+Random Forest,random_split,all_records,rmse,9796.173081854316,9203.918809522103,10388.42735418653,10,0
+Random Forest,random_split,all_records,per_fold_mean_r2,0.524015409526443,0.4679511225747589,0.5800796964781271,10,0
+Random Forest,random_split,all_records,per_fold_sd_r2,0.0286042280365735,0.0,0.0286042280365735,10,0
+Ridge Regression,random_split,all_records,pooled_r2,0.3382529795777363,0.2902100166476629,0.38629594250780974,10,0
+Ridge Regression,random_split,all_records,mae,9452.03310692391,9116.353917470373,9787.712296377445,10,0
+Ridge Regression,random_split,all_records,rmse,11553.234770354222,11121.667242661135,11984.802298047309,10,0
+Ridge Regression,random_split,all_records,per_fold_mean_r2,0.3382529795777363,0.2902100166476629,0.38629594250780974,10,0
+Ridge Regression,random_split,all_records,per_fold_sd_r2,0.0245117157806497,0.0,0.0245117157806497,10,0
+Simple Ridge (population + infrastructure),random_split,all_records,pooled_r2,0.3101744754956705,0.25602538680914133,0.3643235641821997,10,0
+Simple Ridge (population + infrastructure),random_split,all_records,mae,9628.42203557709,9207.734128522154,10049.109942632027,10,0
+Simple Ridge (population + infrastructure),random_split,all_records,rmse,11795.512897398983,11318.662788744376,12272.36300605359,10,0
+Simple Ridge (population + infrastructure),random_split,all_records,per_fold_mean_r2,0.3101744754956705,0.25602538680914133,0.3643235641821997,10,0
+Simple Ridge (population + infrastructure),random_split,all_records,per_fold_sd_r2,0.0276270860645557,0.0,0.0276270860645557,10,0
+Site Mean Baseline,random_split,all_records,pooled_r2,0.6082102724048623,0.5523841646394743,0.6640363801702502,10,0
+Site Mean Baseline,random_split,all_records,mae,7286.16412572088,6782.619818911179,7789.708432530581,10,0
+Site Mean Baseline,random_split,all_records,rmse,8883.04392373755,8442.662678413377,9323.425169061724,10,0
+Site Mean Baseline,random_split,all_records,per_fold_mean_r2,0.6082102724048623,0.5523841646394743,0.6640363801702502,10,0
+Site Mean Baseline,random_split,all_records,per_fold_sd_r2,0.0284827080435653,0.0,0.0284827080435653,10,0
+Extra Trees,loso,all_records,pooled_r2,-0.3184122332408707,-2.7292429578371853,0.1358103776672275,2000,0
+Extra Trees,loso,all_records,mae,12230.928592714346,7538.979532321204,18510.569727987306,2000,0
+Extra Trees,loso,all_records,rmse,16238.944592429943,9022.591993154612,22551.57519232273,2000,0
+Global Mean Baseline,loso,all_records,pooled_r2,-0.1433562697769386,-0.4073722251853124,-0.1106402872163232,2000,0
+Global Mean Baseline,loso,all_records,mae,11065.49143691085,7355.087229332889,17005.46318870034,2000,0
+Global Mean Baseline,loso,all_records,rmse,15122.478535878974,9332.228605915248,22020.549247036437,2000,0
+Gradient Boosting,loso,all_records,pooled_r2,-0.3809590027226024,-2.9470576307441223,0.0687085242572844,2000,0
+Gradient Boosting,loso,all_records,mae,12616.452033339316,7987.96333082586,18824.544520234773,2000,0
+Gradient Boosting,loso,all_records,rmse,16619.677063489027,9729.97991422742,22875.75229217643,2000,0
+Linear Regression,loso,all_records,pooled_r2,-0.118097427952843,-0.9339238252140912,0.0420836821754778,2000,0
+Linear Regression,loso,all_records,mae,11555.13786538586,8307.996201292752,16629.135543114186,2000,0
+Linear Regression,loso,all_records,rmse,14954.503962761924,10118.14638907126,20663.030732797048,2000,0
+Random Forest,loso,all_records,pooled_r2,-0.337662841169065,-2.914769166303511,0.1362084119862794,2000,0
+Random Forest,loso,all_records,mae,12291.604707257464,7530.812266866535,18570.077632495635,2000,0
+Random Forest,loso,all_records,rmse,16357.070271367851,9017.547960903474,22738.832617499127,2000,0
+Ridge Regression,loso,all_records,pooled_r2,-0.1179809785467305,-0.933303438983482,0.0421958479608074,2000,0
+Ridge Regression,loso,all_records,mae,11554.437644739446,8307.7255233411,16629.04220769472,2000,0
+Ridge Regression,loso,all_records,rmse,14953.725189639545,10117.210885349545,20662.43222438448,2000,0
+Simple Ridge (population + infrastructure),loso,all_records,pooled_r2,-0.077952152059358,-0.8135257028629883,0.0556005961324354,2000,0
+Simple Ridge (population + infrastructure),loso,all_records,mae,11377.661369331892,8409.1558694773,16228.278497522875,2000,0
+Simple Ridge (population + infrastructure),loso,all_records,rmse,14683.579194495478,10216.799883913756,20221.966359736703,2000,0
+Extra Trees,loso,original_only,pooled_r2,0.0689610275736841,0.0303750669375463,0.10629813838687,1997,3
+Extra Trees,loso,original_only,mae,7625.856234578166,7320.491186159355,7879.383403611521,1997,3
+Extra Trees,loso,original_only,rmse,9241.63523614974,8930.138875685892,9458.539723349686,1997,3
+Extra Trees,loso,original_only,per_fold_mean_r2,0.06731906881408364,-0.024827322020789994,0.15946545964895728,5,0
+Extra Trees,loso,original_only,per_fold_sd_r2,0.04701346471167022,0.0,0.04701346471167022,5,0
+Global Mean Baseline,loso,original_only,pooled_r2,-0.0013553632392366,-0.0047869440436645,-0.000304392464042,1997,3
+Global Mean Baseline,loso,original_only,mae,8046.162938894036,7891.686984412899,8222.862045016882,1997,3
+Global Mean Baseline,loso,original_only,rmse,9584.269274817752,9413.483575520308,9756.275013434242,1997,3
+Global Mean Baseline,loso,original_only,per_fold_mean_r2,-0.0037181512456709296,-0.012931179113122054,0.005494876621780196,5,0
+Global Mean Baseline,loso,original_only,per_fold_sd_r2,0.0047005244221689415,0.0,0.0047005244221689415,5,0
+Gradient Boosting,loso,original_only,pooled_r2,-0.0171553862231357,-0.0403069657577352,0.005079758420565,1997,3
+Gradient Boosting,loso,original_only,mae,7979.555310124504,7814.826097398251,8126.983238982645,1997,3
+Gradient Boosting,loso,original_only,rmse,9659.586689937105,9468.36213097265,9847.098486233555,1997,3
+Gradient Boosting,loso,original_only,per_fold_mean_r2,-0.019824564912534905,-0.08037080800534424,0.040721678180274425,5,0
+Gradient Boosting,loso,original_only,per_fold_sd_r2,0.030890940353474148,0.0,0.030890940353474148,5,0
+Linear Regression,loso,original_only,pooled_r2,0.0940256839614324,0.0728046121088776,0.1228266430510683,1997,3
+Linear Regression,loso,original_only,mae,7528.185155195189,7244.743586897744,7760.707905923437,1997,3
+Linear Regression,loso,original_only,rmse,9116.3887332921,8823.486681583472,9322.836581915137,1997,3
+Linear Regression,loso,original_only,per_fold_mean_r2,0.0925774729681492,0.02300840367233617,0.16214654226396222,5,0
+Linear Regression,loso,original_only,per_fold_sd_r2,0.03549442311010868,0.0,0.03549442311010868,5,0
+Random Forest,loso,original_only,pooled_r2,0.0735020360726094,0.0368975239254242,0.104541110503523,1997,3
+Random Forest,loso,original_only,mae,7626.129097977069,7326.702986516431,7870.905030646344,1997,3
+Random Forest,loso,original_only,rmse,9219.070315793344,8921.159389253595,9469.357829007837,1997,3
+Random Forest,loso,original_only,per_fold_mean_r2,0.071958632261745,-0.013082455989565547,0.15699972051305555,5,0
+Random Forest,loso,original_only,per_fold_sd_r2,0.0433883103323013,0.0,0.0433883103323013,5,0
+Ridge Regression,loso,original_only,pooled_r2,0.0940630646211609,0.0728337976411845,0.122835530386244,1997,3
+Ridge Regression,loso,original_only,mae,7528.319774777663,7245.135242629092,7760.549086877241,1997,3
+Ridge Regression,loso,original_only,rmse,9116.200659450293,8823.509005493741,9322.529183221945,1997,3
+Ridge Regression,loso,original_only,per_fold_mean_r2,0.09261281388792139,0.02308177147050841,0.16214385630533437,5,0
+Ridge Regression,loso,original_only,per_fold_sd_r2,0.035475021641537235,0.0,0.035475021641537235,5,0
+Simple Ridge (population + infrastructure),loso,original_only,pooled_r2,0.0151287286630641,0.001382620991067,0.032347595034621,1997,3
+Simple Ridge (population + infrastructure),loso,original_only,mae,7970.626974452557,7815.903214078154,8094.428145046884,1997,3
+Simple Ridge (population + infrastructure),loso,original_only,rmse,9505.054852270308,9333.416923294906,9665.216085671294,1997,3
+Simple Ridge (population + infrastructure),loso,original_only,per_fold_mean_r2,0.012573466513915981,-0.028973406039029457,0.05412033906686142,5,0
+Simple Ridge (population + infrastructure),loso,original_only,per_fold_sd_r2,0.021197383955584407,0.0,0.021197383955584407,5,0
+Extra Trees,loso,original_plus_documented_external,pooled_r2,-0.4637736286742779,-5.416592165680761,0.1199709563665053,2000,0
+Extra Trees,loso,original_plus_documented_external,mae,14125.37808907698,7549.40282821802,20873.91575938481,2000,0
+Extra Trees,loso,original_plus_documented_external,rmse,18296.54968978932,9182.850381601966,24632.22338814248,2000,0
+Global Mean Baseline,loso,original_plus_documented_external,pooled_r2,-0.2430190800073344,-0.7059841255448507,-0.2363794300078197,2000,0
+Global Mean Baseline,loso,original_plus_documented_external,mae,12450.239506221753,7137.656740615957,20551.130083696076,2000,0
+Global Mean Baseline,loso,original_plus_documented_external,rmse,16860.526714014657,9470.58460588422,25007.048533045603,2000,0
+Gradient Boosting,loso,original_plus_documented_external,pooled_r2,-0.455408527940857,-5.390113126046023,0.1148271835311077,2000,0
+Gradient Boosting,loso,original_plus_documented_external,mae,14163.02671467836,7783.667710939209,20701.00620207845,2000,0
+Gradient Boosting,loso,original_plus_documented_external,rmse,18244.19467756278,9481.40849490726,24344.8770401093,2000,0
+Linear Regression,loso,original_plus_documented_external,pooled_r2,-0.5045746626259013,-5.569725667132963,0.0798446933612203,2000,0
+Linear Regression,loso,original_plus_documented_external,mae,14435.520145810346,8032.469812367449,20997.82944295237,2000,0
+Linear Regression,loso,original_plus_documented_external,rmse,18549.794899843848,9798.20331757254,24713.275398475394,2000,0
+Random Forest,loso,original_plus_documented_external,pooled_r2,-0.4468908711066437,-5.345852899507144,0.1316331968281444,2000,0
+Random Forest,loso,original_plus_documented_external,mae,14067.507747486388,7553.239660869039,20725.8097052808,2000,0
+Random Forest,loso,original_plus_documented_external,rmse,18190.730025750818,9155.902415359022,24447.376299569685,2000,0
+Ridge Regression,loso,original_plus_documented_external,pooled_r2,-0.5038894448267088,-5.5643568513895865,0.080067916541195,2000,0
+Ridge Regression,loso,original_plus_documented_external,mae,14432.50825854088,8030.833760815594,20995.19625228609,2000,0
+Ridge Regression,loso,original_plus_documented_external,rmse,18545.570417848216,9795.350556477752,24712.769192187745,2000,0
+Simple Ridge (population + infrastructure),loso,original_plus_documented_external,pooled_r2,-0.159111641997413,-2.2701768424212125,0.0836812582229643,2000,0
+Simple Ridge (population + infrastructure),loso,original_plus_documented_external,mae,12868.72018279491,8327.832504699985,19069.269680441703,2000,0
+Simple Ridge (population + infrastructure),loso,original_plus_documented_external,rmse,16281.51726420847,10147.90641414969,22516.15616262223,2000,0
+Extra Trees,ltso,all_records,pooled_r2,-0.3309104367057498,-2.464043691439884,0.0854089617184836,2000,0
+Extra Trees,ltso,all_records,mae,12276.605624510588,7772.150514441299,18214.30825430501,2000,0
+Extra Trees,ltso,all_records,rmse,16315.733512683357,9564.3857147143,22680.138724853776,2000,0
+Global Mean Baseline,ltso,all_records,pooled_r2,-0.1527876033148949,-0.4135658655643872,-0.142330081716689,2000,0
+Global Mean Baseline,ltso,all_records,mae,11135.2159332927,7484.127011423987,17073.09401670206,2000,0
+Global Mean Baseline,ltso,all_records,rmse,15184.721699949809,9500.028516287346,22065.19402272047,2000,0
+Gradient Boosting,ltso,all_records,pooled_r2,-0.3546450883143761,-2.603540745115458,0.0545074070761273,2000,0
+Gradient Boosting,ltso,all_records,mae,12452.753748179492,8047.300857589553,18396.274222641976,2000,0
+Gradient Boosting,ltso,all_records,rmse,16460.57308166058,9791.946395083132,22688.64605133927,2000,0
+Linear Regression,ltso,all_records,pooled_r2,-0.1436008618349284,-1.020579032781359,0.0294489395843859,2000,0
+Linear Regression,ltso,all_records,mae,11651.970092091273,8367.208935892182,16750.13327818315,2000,0
+Linear Regression,ltso,all_records,rmse,15124.095984633916,10215.98015102352,20880.53133939966,2000,0
+Random Forest,ltso,all_records,pooled_r2,-0.3306444986420571,-2.579380522873996,0.1014467380460451,2000,0
+Random Forest,ltso,all_records,mae,12217.169777341964,7628.516394876368,18322.497355690502,2000,0
+Random Forest,ltso,all_records,rmse,16314.103353647137,9164.817170815842,22668.43010648876,2000,0
+Ridge Regression,ltso,all_records,pooled_r2,-0.1434586768255772,-1.0200375228659224,0.0295255745211166,2000,0
+Ridge Regression,ltso,all_records,mae,11651.200584683836,8366.897184259908,16749.859973164785,2000,0
+Ridge Regression,ltso,all_records,rmse,15123.15575861369,10215.177575795198,20879.79134059532,2000,0
+Simple Ridge (population + infrastructure),ltso,all_records,pooled_r2,-0.0877358514860779,-0.8410113264802327,0.050938190177488,2000,0
+Simple Ridge (population + infrastructure),ltso,all_records,mae,11402.9145410058,8441.559832707926,16243.540578467038,2000,0
+Simple Ridge (population + infrastructure),ltso,all_records,rmse,14750.064161036633,10297.38394146056,20284.260580419363,2000,0
+Extra Trees,ltso,original_only,pooled_r2,0.059856429914357,0.0302224320544275,0.085393629296137,1997,3
+Extra Trees,ltso,original_only,mae,7670.447375621653,7385.798694057075,7889.570198979284,1997,3
+Extra Trees,ltso,original_only,rmse,9286.712117366833,9035.466555354971,9479.143173171224,1997,3
+Global Mean Baseline,ltso,original_only,pooled_r2,-0.0016063564316879,-0.0049446103828683,-0.0006264569409046,1997,3
+Global Mean Baseline,ltso,original_only,mae,8047.165191423744,7893.150383606077,8223.329606632145,1997,3
+Global Mean Baseline,ltso,original_only,rmse,9585.470364714334,9415.040352483313,9757.266260676475,1997,3
+Gradient Boosting,ltso,original_only,pooled_r2,-0.0309571234841936,-0.0559582134398515,-0.0027708773942236,1997,3
+Gradient Boosting,ltso,original_only,mae,7985.9758043517395,7812.6397356444495,8170.037910477841,1997,3
+Gradient Boosting,ltso,original_only,rmse,9724.901130413306,9528.9828753857,9920.63777557013,1997,3
+Linear Regression,ltso,original_only,pooled_r2,0.0889701173421042,0.068060912409164,0.1167949156670206,1997,3
+Linear Regression,ltso,original_only,mae,7543.633787153341,7260.907337761785,7773.788661843953,1997,3
+Linear Regression,ltso,original_only,rmse,9141.789228719725,8853.967023675123,9345.618580023402,1997,3
+Random Forest,ltso,original_only,pooled_r2,0.0612973489852003,0.0271469382707264,0.0878502553481714,1997,3
+Random Forest,ltso,original_only,mae,7685.986522742548,7406.055901682724,7911.375824837066,1997,3
+Random Forest,ltso,original_only,rmse,9279.592709101054,9005.514320495056,9500.227882341596,1997,3
+Ridge Regression,ltso,original_only,pooled_r2,0.0890386649422435,0.0681186992583171,0.1168292020374697,1997,3
+Ridge Regression,ltso,original_only,mae,7543.74444011764,7261.292056206629,7773.483906036606,1997,3
+Ridge Regression,ltso,original_only,rmse,9141.445299550924,8853.876740696147,9345.121007921458,1997,3
+Simple Ridge (population + infrastructure),ltso,original_only,pooled_r2,0.0139870422820574,0.000384107720927,0.0313036830364024,1997,3
+Simple Ridge (population + infrastructure),ltso,original_only,mae,7974.722503359948,7820.453817273995,8097.849449595065,1997,3
+Simple Ridge (population + infrastructure),ltso,original_only,rmse,9510.562500273936,9339.706160957798,9669.385208555495,1997,3
+Extra Trees,ltso,original_plus_documented_external,pooled_r2,-0.4035309683175108,-4.54167102621785,0.0928005273575308,2000,0
+Extra Trees,ltso,original_plus_documented_external,mae,13665.719866454365,7590.883011398739,21189.90640388146,2000,0
+Extra Trees,ltso,original_plus_documented_external,rmse,17916.090186224137,9203.41408410453,24771.33123098257,2000,0
+Global Mean Baseline,ltso,original_plus_documented_external,pooled_r2,-0.2691903655465852,-0.7174042064087754,-0.2609018624973204,2000,0
+Global Mean Baseline,ltso,original_plus_documented_external,mae,12704.186560047516,7553.182069804122,20685.39602036776,2000,0
+Global Mean Baseline,ltso,original_plus_documented_external,rmse,17037.09807636322,9834.60678081986,25087.39935152043,2000,0
+Gradient Boosting,ltso,original_plus_documented_external,pooled_r2,-0.4015338011430698,-4.512397632576205,0.0845541900987768,2000,0
+Gradient Boosting,ltso,original_plus_documented_external,mae,13739.088334293405,7834.468119884462,21074.40730617811,2000,0
+Gradient Boosting,ltso,original_plus_documented_external,rmse,17903.338716551014,9498.407722760096,24617.164178851544,2000,0
+Linear Regression,ltso,original_plus_documented_external,pooled_r2,-0.4249313044194622,-4.718210676953415,0.07423941869268,2000,0
+Linear Regression,ltso,original_plus_documented_external,mae,13887.862885394605,8048.644092618487,20991.32931301474,2000,0
+Linear Regression,ltso,original_plus_documented_external,rmse,18052.16124030374,9810.246054338457,24800.70759841359,2000,0
+Random Forest,ltso,original_plus_documented_external,pooled_r2,-0.3828070317105314,-4.462751838963279,0.1044086778949027,2000,0
+Random Forest,ltso,original_plus_documented_external,mae,13593.44110268864,7609.798371740081,21029.79461339628,2000,0
+Random Forest,ltso,original_plus_documented_external,rmse,17783.327631252298,9194.923129450195,24568.136659786225,2000,0
+Ridge Regression,ltso,original_plus_documented_external,pooled_r2,-0.4242326619114562,-4.7128622979737536,0.0744834980575531,2000,0
+Ridge Regression,ltso,original_plus_documented_external,mae,13884.493168096122,8046.267095496603,20991.00632004288,2000,0
+Ridge Regression,ltso,original_plus_documented_external,rmse,18047.73521869213,9806.55017456184,24800.666202277174,2000,0
+Simple Ridge (population + infrastructure),ltso,original_plus_documented_external,pooled_r2,-0.1460310809420859,-2.088622445638742,0.0764812191030496,2000,0
+Simple Ridge (population + infrastructure),ltso,original_plus_documented_external,mae,12685.344889699494,8406.341159742382,18882.919337242205,2000,0
+Simple Ridge (population + infrastructure),ltso,original_plus_documented_external,rmse,16189.388243953585,10230.791477305022,22454.45561319841,2000,0

@@ -1,0 +1,90 @@
+dataset,path,rows,category,confidence,reason
+added_waterfalls_metadata.csv,added_waterfalls_metadata.csv,5,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+augmented_jharkhand_falls.csv,augmented_jharkhand_falls.csv,2010,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+augmented_sites_metadata.csv,augmented_sites_metadata.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+SmartTour_Jharkhand_Final_Results.xlsx,SmartTour_Jharkhand_Final_Results.xlsx,21,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+SmartTour_SC_Analysis.xlsx,SmartTour_SC_Analysis.xlsx,27,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+original_1005_data_records.csv,original_1005_data_records.csv,1005,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+all_records.csv,data/processed/all_records.csv,2010,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+original_only.csv,data/processed/original_only.csv,1005,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+original_plus_documented_external.csv,data/processed/original_plus_documented_external.csv,1407,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+provenance_by_site.csv,data/processed/provenance_by_site.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+augmented_jharkhand_falls_feature_mapping.json,models/augmented_jharkhand_falls_feature_mapping.json,14,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+cross_dataset_generalization.csv,models/cross_dataset_generalization.csv,20,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+dataset_classification.csv,models/dataset_classification.csv,89,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+dataset_inventory.csv,models/dataset_inventory.csv,89,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+dataset_profiles.json,models/dataset_profiles.json,8,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+pipeline_nn_training_history_waterfall.csv,models/pipeline_nn_training_history_waterfall.csv,40,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+tourism_schema.json,models/tourism_schema.json,20,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+unseen_site_generalization.csv,models/unseen_site_generalization.csv,6,other,Medium,Metadata/reference support file without dedicated terrain classification.
+waterfall_k_selection.csv,models/waterfall_k_selection.csv,5,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+E7_data_origin_robustness.csv,paper_outputs/tables/E7_data_origin_robustness.csv,4,other,Medium,Metadata/reference support file without dedicated terrain classification.
+E8_circularity_feature_group_ablation.csv,paper_outputs/tables/E8_circularity_feature_group_ablation.csv,7,other,Medium,Metadata/reference support file without dedicated terrain classification.
+E9_component_importance_summary.csv,paper_outputs/tables/E9_component_importance_summary.csv,6,other,Medium,Metadata/reference support file without dedicated terrain classification.
+E9_feature_importance.csv,paper_outputs/tables/E9_feature_importance.csv,13,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T10_road_proximity_direction_comparison.csv,paper_outputs/tables/T10_road_proximity_direction_comparison.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+T11_site_component_breakdown.csv,paper_outputs/tables/T11_site_component_breakdown.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+T12_crowd_kmeans_ablation.csv,paper_outputs/tables/T12_crowd_kmeans_ablation.csv,7,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T12_crowd_leave_site_out.csv,paper_outputs/tables/T12_crowd_leave_site_out.csv,9,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T12_crowd_prediction_benchmark.csv,paper_outputs/tables/T12_crowd_prediction_benchmark.csv,16,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T13_stp_vs_demand_correlation.csv,paper_outputs/tables/T13_stp_vs_demand_correlation.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+T1_dataset_summary.csv,paper_outputs/tables/T1_dataset_summary.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+T2_stp_components.csv,paper_outputs/tables/T2_stp_components.csv,6,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T3_e1_random_split_results.csv,paper_outputs/tables/T3_e1_random_split_results.csv,18,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T4_e2_leave_site_out_results.csv,paper_outputs/tables/T4_e2_leave_site_out_results.csv,15,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T5b_forecast_error_injection.csv,paper_outputs/tables/T5b_forecast_error_injection.csv,10,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T5c_kmeans_contingency_data_origin.csv,paper_outputs/tables/T5c_kmeans_contingency_data_origin.csv,2,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T5d_kmeans_contingency_site_name.csv,paper_outputs/tables/T5d_kmeans_contingency_site_name.csv,2,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+T5_e3_forecast_then_score.csv,paper_outputs/tables/T5_e3_forecast_then_score.csv,5,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T6_e4_kmeans_ablation.csv,paper_outputs/tables/T6_e4_kmeans_ablation.csv,8,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T7_e6_weight_sensitivity.csv,paper_outputs/tables/T7_e6_weight_sensitivity.csv,13,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T8_classification_metrics.csv,paper_outputs/tables/T8_classification_metrics.csv,2,other,Medium,Metadata/reference support file without dedicated terrain classification.
+T9_persite_stp_comparison.csv,paper_outputs/tables/T9_persite_stp_comparison.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+stp_config.json,paper_stp/stp_config.json,28,other,Medium,Metadata/reference support file without dedicated terrain classification.
+combined_tourism_dataset.csv,processed_data/combined_tourism_dataset.csv,2010,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+waterfall_standardized.csv,processed_data/waterfall_standardized.csv,2010,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+demand_by_variant.csv,results/demand_by_variant.csv,22,other,Medium,Metadata/reference support file without dedicated terrain classification.
+duplicates_report.csv,results/duplicates_report.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+evaluation_protocol.json,results/evaluation_protocol.json,10,other,Medium,Metadata/reference support file without dedicated terrain classification.
+feature_importance.csv,results/feature_importance.csv,12,other,Medium,Metadata/reference support file without dedicated terrain classification.
+footfall_by_site_provenance.csv,results/footfall_by_site_provenance.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+hyperparameters.csv,results/hyperparameters.csv,7,other,Medium,Metadata/reference support file without dedicated terrain classification.
+kmeans_ablation.csv,results/kmeans_ablation.csv,1,other,Medium,Metadata/reference support file without dedicated terrain classification.
+kmeans_cluster_provenance_current.csv,results/kmeans_cluster_provenance_current.csv,2,other,Medium,Metadata/reference support file without dedicated terrain classification.
+kmeans_cluster_sites_current.csv,results/kmeans_cluster_sites_current.csv,2,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+kmeans_cluster_summary_current.csv,results/kmeans_cluster_summary_current.csv,2,other,Medium,Metadata/reference support file without dedicated terrain classification.
+kmeans_selection_current.csv,results/kmeans_selection_current.csv,5,other,Medium,Metadata/reference support file without dedicated terrain classification.
+loso_ci.csv,results/loso_ci.csv,21,other,Medium,Metadata/reference support file without dedicated terrain classification.
+loso_folds_all_records.csv,results/loso_folds_all_records.csv,70,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+loso_folds_original_only.csv,results/loso_folds_original_only.csv,35,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+loso_folds_original_plus_documented_external.csv,results/loso_folds_original_plus_documented_external.csv,49,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+loso_metrics.csv,results/loso_metrics.csv,21,other,Medium,Metadata/reference support file without dedicated terrain classification.
+loso_per_site.csv,results/loso_per_site.csv,35,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+loso_predictions_all_records.csv,results/loso_predictions_all_records.csv,14070,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+loso_predictions_original_only.csv,results/loso_predictions_original_only.csv,7035,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+loso_predictions_original_plus_documented_external.csv,results/loso_predictions_original_plus_documented_external.csv,9849,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+lotso_ci.csv,results/lotso_ci.csv,21,other,Medium,Metadata/reference support file without dedicated terrain classification.
+lotso_folds_all_records.csv,results/lotso_folds_all_records.csv,315,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+lotso_folds_original_only.csv,results/lotso_folds_original_only.csv,70,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+lotso_folds_original_plus_documented_external.csv,results/lotso_folds_original_plus_documented_external.csv,147,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+lotso_metrics.csv,results/lotso_metrics.csv,21,other,Medium,Metadata/reference support file without dedicated terrain classification.
+ltso_ci.csv,results/ltso_ci.csv,21,other,Medium,Metadata/reference support file without dedicated terrain classification.
+ltso_metrics.csv,results/ltso_metrics.csv,7,other,Medium,Metadata/reference support file without dedicated terrain classification.
+ltso_predictions_all_records.csv,results/ltso_predictions_all_records.csv,126630,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+ltso_predictions_original_only.csv,results/ltso_predictions_original_only.csv,28140,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+ltso_predictions_original_plus_documented_external.csv,results/ltso_predictions_original_plus_documented_external.csv,59094,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+main_table.csv,results/main_table.csv,22,other,Medium,Metadata/reference support file without dedicated terrain classification.
+metric_data_matrix.csv,results/metric_data_matrix.csv,42,other,Medium,Metadata/reference support file without dedicated terrain classification.
+provenance_by_site.csv,results/provenance_by_site.csv,10,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+random_split_metrics.csv,results/random_split_metrics.csv,24,other,Medium,Metadata/reference support file without dedicated terrain classification.
+random_split_predictions.csv,results/random_split_predictions.csv,72160,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+site_only_baseline.csv,results/site_only_baseline.csv,1,other,Medium,Metadata/reference support file without dedicated terrain classification.
+source_data_forensics.csv,results/source_data_forensics.csv,6,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+source_feature_target_correlations.csv,results/source_feature_target_correlations.csv,60,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+stp_actual_vs_predicted_seed0.csv,results/stp_actual_vs_predicted_seed0.csv,205,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+stp_evaluation_metrics.csv,results/stp_evaluation_metrics.csv,7,other,Medium,Metadata/reference support file without dedicated terrain classification.
+stp_rank_robustness.csv,results/stp_rank_robustness.csv,30,waterfall,High,"Matched waterfall indicators: falls/waterfall naming, escarpment topography, Jharkhand waterfall network."
+stp_sourcefile_correlation_matrix.csv,results/stp_sourcefile_correlation_matrix.csv,14,other,Medium,Metadata/reference support file without dedicated terrain classification.
+stp_vs_footfall_corr.csv,results/stp_vs_footfall_corr.csv,3,other,Medium,Metadata/reference support file without dedicated terrain classification.
+tidy_metrics.csv,results/tidy_metrics.csv,260,other,Medium,Metadata/reference support file without dedicated terrain classification.
+variance_decomposition.csv,results/variance_decomposition.csv,5,other,Medium,Metadata/reference support file without dedicated terrain classification.

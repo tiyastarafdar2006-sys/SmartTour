@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{K-Means Augmentation Ablation for Footfall Prediction (Paired Wilcoxon & Bootstrap 95\% CI)}
+\label{tab:crowd_ablation}
+\small
+\begin{tabular}{lrrrrrrrrl}
+\toprule
+Model_Family & Plain_R2_Mean & Hybrid_R2_Mean & Delta_R2 & Bootstrap_95CI_Lower & Bootstrap_95CI_Upper & Wilcoxon_W & p_value & Cohens_d & Statistically_Significant \\
+\midrule
+Linear Regression & 0.3484 & 0.3565 & 0.0081 & 0.0042 & 0.0119 & NaN & 1.0000 & 0.5519 & No (p >= 0.05) \\
+Ridge Regression & 0.3484 & 0.3565 & 0.0080 & 0.0043 & 0.0118 & NaN & 1.0000 & 0.5537 & No (p >= 0.05) \\
+Random Forest & 0.5133 & 0.5102 & -0.0031 & -0.0046 & -0.0017 & NaN & 1.0000 & -0.9905 & No (p >= 0.05) \\
+Extra Trees & 0.5389 & 0.5279 & -0.0110 & -0.0231 & 0.0012 & NaN & 1.0000 & -1.1242 & No (p >= 0.05) \\
+Gradient Boosting & 0.5065 & 0.5049 & -0.0016 & -0.0035 & 0.0003 & NaN & 1.0000 & -0.3284 & No (p >= 0.05) \\
+ANN 64->32->1 & 0.4621 & 0.4665 & 0.0044 & -0.0053 & 0.0141 & NaN & 1.0000 & 0.3483 & No (p >= 0.05) \\
+ANN 128->64->32->1 & 0.4729 & 0.4584 & -0.0145 & -0.0203 & -0.0087 & NaN & 1.0000 & -3.4026 & No (p >= 0.05) \\
+\bottomrule
+\end{tabular}
+\end{table}

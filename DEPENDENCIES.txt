@@ -1,0 +1,207 @@
+SmartTour dependency map
+Scope: Makefile targets, tests, build_conference_pdf.py, their direct project dependencies, and a read-only check of supplementary paper outputs. Paths are relative to the project root.
+
+Execution entry points
+----------------------
+Makefile targets:
+- data: src/audit_data.py
+- results: src/audit_data.py, src/evaluate_demand.py, src/cluster_bootstrap.py, src/metric_matrix.py, src/variance_provenance.py, src/stp_robustness.py, src/rank_correlation.py, src/weight_robustness_round2.py, src/make_tables.py, src/source_forensics.py, src/duplicates_report.py, src/site_only_baseline.py, src/stp_analysis.py, src/build_tidy_metrics.py, src/render_paper.py, src/feature_importance.py
+- figures: src/stp_analysis.py, src/plots.py
+- test: tests/test_consistency.py, tests/test_fix_spec.py, tests/test_text_matches_results.py
+- PDF build: build_conference_pdf.py
+
+Project Python files in the direct execution/test chain:
+- src/audit_data.py
+- src/evaluate_demand.py
+- src/cluster_bootstrap.py
+- src/metric_matrix.py
+- src/variance_provenance.py
+- src/stp_robustness.py
+- src/rank_correlation.py
+- src/weight_robustness_round2.py
+- src/make_tables.py
+- src/source_forensics.py
+- src/duplicates_report.py
+- src/site_only_baseline.py
+- src/stp_analysis.py
+- src/build_tidy_metrics.py
+- src/render_paper.py
+- src/feature_importance.py
+- src/plots.py
+- src/analyze_kmeans.py (producer of K-Means files consumed by the paper renderer)
+- src/plot_results.py (source-file figure producer; retained as part of src/)
+- tests/test_consistency.py
+- tests/test_fix_spec.py
+- tests/test_text_matches_results.py
+- build_conference_pdf.py
+
+Configuration and templates
+---------------------------
+- Makefile
+- requirements.txt
+- requirements_paper.txt (supplementary paper experiment environment)
+- CONFERENCE_PAPER_PLAN_AND_DRAFT.md (template read by src/render_paper.py)
+- CONFERENCE_PAPER_RENDERED.md (renderer output; read by build_conference_pdf.py and tests)
+- README.md
+
+Input data
+----------
+- augmented_jharkhand_falls.csv
+- data/processed/all_records.csv
+- data/processed/original_only.csv
+- data/processed/original_plus_documented_external.csv
+- data/processed/provenance_by_site.csv
+- paper_outputs/tables/T12_crowd_prediction_benchmark.csv
+- paper_outputs/tables/T12_crowd_leave_site_out.csv
+- paper_outputs/tables/T13_stp_vs_demand_correlation.csv
+
+The three paper-output CSVs above are read by build_conference_pdf.py and/or src/plots.py. The other paper_outputs/tables files are retained because paper_stp/run_paper_experiments.py and paper_stp/verify_results.py generate/read the supplementary paper experiment tables.
+
+Results read or written by the Makefile/tests/renderer
+------------------------------------------------------
+- results/bootstrap_audit.md
+- results/demand_by_variant.csv
+- results/duplicates_report.csv
+- results/duplicates_report.txt
+- results/evaluation_protocol.json
+- results/feature_importance.csv
+- results/footfall_by_site_provenance.csv
+- results/hyperparameters.csv
+- results/kmeans_ablation.csv
+- results/kmeans_cluster_provenance_current.csv
+- results/kmeans_cluster_sites_current.csv
+- results/kmeans_cluster_summary_current.csv
+- results/kmeans_selection_current.csv
+- results/loso_ci.csv
+- results/loso_folds_all_records.csv
+- results/loso_folds_original_only.csv
+- results/loso_folds_original_plus_documented_external.csv
+- results/loso_metrics.csv
+- results/loso_per_site.csv
+- results/loso_predictions_all_records.csv
+- results/loso_predictions_original_only.csv
+- results/loso_predictions_original_plus_documented_external.csv
+- results/lotso_ci.csv
+- results/lotso_folds_all_records.csv
+- results/lotso_folds_original_only.csv
+- results/lotso_folds_original_plus_documented_external.csv
+- results/lotso_metrics.csv
+- results/ltso_ci.csv
+- results/ltso_metrics.csv
+- results/ltso_predictions_all_records.csv
+- results/ltso_predictions_original_only.csv
+- results/ltso_predictions_original_plus_documented_external.csv
+- results/main_table.csv
+- results/main_table.md
+- results/main_table.tex
+- results/metric_data_matrix.csv
+- results/numbers.json
+- results/provenance_by_site.csv
+- results/random_split_metrics.csv
+- results/random_split_predictions.csv
+- results/site_only_baseline.csv
+- results/source_data_forensics.csv
+- results/source_data_forensics.md
+- results/source_feature_target_correlations.csv
+- results/stp_actual_vs_predicted_seed0.csv
+- results/stp_evaluation_metrics.csv
+- results/stp_rank_robustness.csv
+- results/stp_sourcefile_correlation_matrix.csv
+- results/stp_vs_footfall_corr.csv
+- results/tidy_metrics.csv
+- results/variance_decomposition.csv
+
+File handled separately as unsure, not referenced by the execution chain:
+- results/figure3_bugreport.md
+
+Data and processed files written by the pipeline
+------------------------------------------------
+- BLOCKERS.md
+- data/processed/all_records.csv
+- data/processed/original_only.csv
+- data/processed/original_plus_documented_external.csv
+- data/processed/provenance_by_site.csv
+- results/provenance_by_site.csv
+- results/duplicates_report.txt
+
+Figures read or written by the Makefile/tests/paper
+--------------------------------------------------
+Root figures:
+- figures/fig_held_site_original_only.png
+- figures/fig_loso_original_only.png
+- figures/fig_random_split_original_only.png
+- figures/fig_sourcefile_correlation_matrix.png
+- figures/fig_stp_actual_vs_predicted_sourcefile.png
+- figures/fig_stp_vs_footfall.png
+- figures/footfall_by_site.png
+- figures/kmeans_selection_current.png
+
+The rendered paper links to these six image paths:
+- paper_outputs/figures/conference_framework.png
+- figures/fig_sourcefile_correlation_matrix.png
+- figures/fig_stp_actual_vs_predicted_sourcefile.png
+- figures/fig_random_split_original_only.png
+- figures/fig_stp_vs_footfall.png
+- figures/kmeans_selection_current.png
+
+build_conference_pdf.py writes:
+- SmartTour_Jharkhand_Final_Submission_Final_Format_Updated.pdf
+- paper_outputs/figures/conference_framework.png
+- paper_outputs/figures/conference_random_split_performance.png
+- paper_outputs/figures/conference_spatial_transfer.png
+- paper_outputs/figures/conference_stp_vs_footfall.png
+
+Other `paper_outputs/figures` assets (kept conservatively) are produced by paper_stp/run_paper_experiments.py:
+- paper_outputs/figures/F1_framework_schematic.pdf
+- paper_outputs/figures/F1_framework_schematic.png
+- paper_outputs/figures/F2_flow_diagram.pdf
+- paper_outputs/figures/F2_flow_diagram.png
+- paper_outputs/figures/F3_kmeans_silhouette_elbow.pdf
+- paper_outputs/figures/F3_kmeans_silhouette_elbow.png
+- paper_outputs/figures/F4_model_comparison_r2.pdf
+- paper_outputs/figures/F4_model_comparison_r2.png
+- paper_outputs/figures/F5_actual_vs_predicted_scatter.pdf
+- paper_outputs/figures/F5_actual_vs_predicted_scatter.png
+- paper_outputs/figures/F6_residual_histogram.pdf
+- paper_outputs/figures/F6_residual_histogram.png
+- paper_outputs/figures/F7_leave_site_out_cv.pdf
+- paper_outputs/figures/F7_leave_site_out_cv.png
+- paper_outputs/figures/F8_weight_sensitivity.pdf
+- paper_outputs/figures/F8_weight_sensitivity.png
+- paper_outputs/figures/F9_feature_importance.pdf
+- paper_outputs/figures/F9_feature_importance.png
+- paper_outputs/figures/F10_confusion_matrix.pdf
+- paper_outputs/figures/F10_confusion_matrix.png
+- paper_outputs/figures/F11_persite_actual_vs_pred.pdf
+- paper_outputs/figures/F11_persite_actual_vs_pred.png
+
+Supplementary paper experiment code and generated assets kept in place
+----------------------------------------------------------------------
+- paper_stp/__init__.py
+- paper_stp/models.py
+- paper_stp/run_paper_experiments.py
+- paper_stp/stp.py
+- paper_stp/stp_config.json
+- paper_stp/verify_results.py
+- paper_outputs/algorithm1.md
+- paper_outputs/CHANGELOG.md
+- paper_outputs/README_REPRODUCE.md
+- paper_outputs/RESULTS_FOR_WRITER.md
+- paper_outputs/run_log.txt
+- paper_outputs/verification.txt
+- All 40 files in paper_outputs/tables/
+- The 26 files in paper_outputs/figures/ listed above
+
+Other script references found outside the Makefile/test/PDF chain:
+- visualizations.py and run_multidataset_nn.py refer to results/plots/*.png. All 10 files in results/plots/ are therefore retained.
+- Root files under models/, processed_data/, and the remaining project-level scripts are not direct dependencies of the specified Makefile/test/PDF chain; they are not classified as unneeded because their broader project role is uncertain.
+
+PDF fonts
+---------
+build_conference_pdf.py resolves DejaVu Sans using the installed Matplotlib package:
+- C:\Users\tiyas\AppData\Local\Programs\Python\Python314\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+- C:\Users\tiyas\AppData\Local\Programs\Python\Python314\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans-Bold.ttf
+- C:\Users\tiyas\AppData\Local\Programs\Python\Python314\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans-Oblique.ttf
+- C:\Users\tiyas\AppData\Local\Programs\Python\Python314\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSansMono.ttf
+
+Python packages are imported from the active Python environment and are declared in requirements.txt / requirements_paper.txt; they are not project files to move.

@@ -1,0 +1,6 @@
+Name,Latitude,Longitude,Elevation_reference_m,Official_footfall_per_year,Feature_status
+Dassam Falls,23.14593,85.46713,297.75,,model-augmented (bootstrap + documented adjustments)
+Panchghagh Falls,22.94472,85.25472,550.0,,model-augmented (bootstrap + documented adjustments)
+Perwaghagh Falls,22.8356,85.16465,550.0,,model-augmented (bootstrap + documented adjustments)
+Lodh Waterfall,23.481078,84.019503,608.0,84000.0,model-augmented (bootstrap + documented adjustments)
+Upper Ghaghri Waterfall,23.497991,84.26345,650.0,54000.0,model-augmented (bootstrap + documented adjustments)

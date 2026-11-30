@@ -1,0 +1,20 @@
+=== SmartTour-STP Experiment Run Log ===
+Started: 2026-11-09T23:49:38.888410
+
+[2026-11-09 23:49:38] ================================================================================
+[2026-11-09 23:49:38] SmartTour-STP: Sustainable Tourism Potential Research Pipeline
+[2026-11-09 23:49:38] ================================================================================
+[2026-11-09 23:49:38] Execution Mode: FULL RIGOROUS RUN
+[2026-11-09 23:49:38] Loaded Dataset: augmented_jharkhand_falls.csv (Rows: 2010, Columns: 15)
+[2026-11-09 23:49:38] Site Count: 10 | Data Origins: {'original': 1005, 'model_augmented': 603, 'documented_external': 402}
+[2026-11-09 23:49:38] Generating Table T1 (Dataset Summary)...
+[2026-11-09 23:49:38] Saved Table: T1_dataset_summary.csv and T1_dataset_summary.tex
+[2026-11-09 23:49:38] Generating Table T2 (STP Component Definitions & Weights)...
+[2026-11-09 23:49:38] Saved Table: T2_stp_components.csv and T2_stp_components.tex
+[2026-11-09 23:49:38] Starting E1: Random Stratified Split Benchmark across 10 seeds...
+[2026-11-09 23:49:38]   [E1 Seed 42 (1/10)]
+[2026-11-09 23:50:04]   [E1 Seed 43 (2/10)]
+[2026-11-09 23:50:30]   [E1 Seed 44 (3/10)]
+[2026-11-09 23:51:35]   [E1 Seed 45 (4/10)]
+[2026-11-09 23:53:21]   [E1 Seed 46 (5/10)]
+[2026-11-09 23:55:02]   [E1 Seed 47 (6/10)]

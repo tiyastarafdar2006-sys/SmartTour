@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Forecast-then-Score Non-Circular Verification Results (Site-Level Spearman & Kendall, n=10)}
+\label{tab:e3_forecast_then_score}
+\small
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Demand_Model & Crowd_R2 & Crowd_MAE & STP_hat_R2 & STP_hat_MAE & STP_hat_RMSE & Site_Spearman_rho & Spearman_pval & Site_Kendall_tau & Kendall_pval \\
+\midrule
+Random Forest Regressor & 0.5110 & 7515.0244 & 0.9953 & 0.0035 & 0.0045 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Extra Trees Regressor & 0.5526 & 7492.4310 & 0.9957 & 0.0035 & 0.0043 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Gradient Boosting & 0.5102 & 7581.3133 & 0.9953 & 0.0035 & 0.0045 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Linear Regression & 0.3610 & 9072.7215 & 0.9938 & 0.0042 & 0.0051 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Ridge Regression & 0.3610 & 9072.5517 & 0.9938 & 0.0042 & 0.0051 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,3 @@
+Feature_Set,N_Features,CV_MAE,CV_RMSE,CV_R2,CV_MAPE,CV_Derived_Score,Decision
+Baseline Features (12 Variables + K=2 Clusters),14,7863.457390712608,9842.600481262578,0.5141616197712878,16.267839272217902,83.7321607277821,RETAINED (Parsimonious Benchmark)
+Augmented Features (12 Vars + 5 Interaction Terms + K=2 Clusters),19,7854.301546848546,9842.602282826654,0.5139088622828856,16.25747797562595,83.74252202437405,Ablated (Negligible Incremental Signal over Tree Splitting)

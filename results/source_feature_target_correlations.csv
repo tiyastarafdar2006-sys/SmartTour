@@ -1,0 +1,61 @@
+Site,Feature,Correlation_with_target
+Hundru Falls,Elevation,-0.033252249400912655
+Hundru Falls,Slope,-0.25755178262718126
+Hundru Falls,Temperature,0.0053095178780200305
+Hundru Falls,Humidity,0.0410630864359625
+Hundru Falls,Wind Speed,0.016494349499647665
+Hundru Falls,Population_Density,-0.007666954987625804
+Hundru Falls,Attraction_Score,0.06008514736276712
+Hundru Falls,Distance_to_Nearest_attraction,-0.007408037364608279
+Hundru Falls,Road_Proximity,-0.05502572182652428
+Hundru Falls,Infrastructure_Score,-0.11237609614368659
+Hundru Falls,Social_Media_Activity,-0.1962585697511822
+Hundru Falls,Sentiment_Score,-0.05837593402679438
+Jonha Falls,Elevation,0.037445817733288256
+Jonha Falls,Slope,-0.2669222346129871
+Jonha Falls,Temperature,0.0689654167698857
+Jonha Falls,Humidity,0.018505207100889733
+Jonha Falls,Wind Speed,-0.19110734953820324
+Jonha Falls,Population_Density,0.007835548677611045
+Jonha Falls,Attraction_Score,-0.06383861638695797
+Jonha Falls,Distance_to_Nearest_attraction,-0.023250351491060382
+Jonha Falls,Road_Proximity,-0.024305023137323113
+Jonha Falls,Infrastructure_Score,-0.27226898520402393
+Jonha Falls,Social_Media_Activity,-0.057327127392107775
+Jonha Falls,Sentiment_Score,-0.05479830120158412
+Purnapani Falls,Elevation,0.06136950736749472
+Purnapani Falls,Slope,-0.1676541853544581
+Purnapani Falls,Temperature,0.09201346020804746
+Purnapani Falls,Humidity,0.10620200824756139
+Purnapani Falls,Wind Speed,-0.14232861681579456
+Purnapani Falls,Population_Density,0.05196640743806947
+Purnapani Falls,Attraction_Score,0.06219040964822591
+Purnapani Falls,Distance_to_Nearest_attraction,0.10313711520135688
+Purnapani Falls,Road_Proximity,0.1534967945172572
+Purnapani Falls,Infrastructure_Score,-0.09706079421481015
+Purnapani Falls,Social_Media_Activity,0.03398680245275574
+Purnapani Falls,Sentiment_Score,-0.0823531463978806
+Sita Falls,Elevation,0.008920286071262771
+Sita Falls,Slope,-0.1874252578545722
+Sita Falls,Temperature,0.05958680369587339
+Sita Falls,Humidity,-0.027327424586710135
+Sita Falls,Wind Speed,-0.06280149449528952
+Sita Falls,Population_Density,-0.12096582866741813
+Sita Falls,Attraction_Score,0.14196626527262318
+Sita Falls,Distance_to_Nearest_attraction,0.03177475554068785
+Sita Falls,Road_Proximity,-0.0638404400710266
+Sita Falls,Infrastructure_Score,-0.08915779496355322
+Sita Falls,Social_Media_Activity,-0.0870292968678196
+Sita Falls,Sentiment_Score,-0.1886168897519893
+Tiru Falls,Elevation,0.02806760189901751
+Tiru Falls,Slope,-0.3629916103153165
+Tiru Falls,Temperature,-0.039551302094860574
+Tiru Falls,Humidity,-0.01608562528307454
+Tiru Falls,Wind Speed,-0.12438325956446189
+Tiru Falls,Population_Density,0.029354291239888152
+Tiru Falls,Attraction_Score,0.002480714190446923
+Tiru Falls,Distance_to_Nearest_attraction,0.036903240384763586
+Tiru Falls,Road_Proximity,-0.053737173466730605
+Tiru Falls,Infrastructure_Score,-0.15013446123955795
+Tiru Falls,Social_Media_Activity,-0.07821283350220837
+Tiru Falls,Sentiment_Score,-0.1653942711632367

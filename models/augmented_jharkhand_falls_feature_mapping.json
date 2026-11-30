@@ -1,0 +1,104 @@
+{
+  "dataset_filename": "augmented_jharkhand_falls.csv",
+  "dataset_category": "waterfall",
+  "feature_mappings": [
+    {
+      "source_column": "Name",
+      "standard_column": "destination",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized destination variable."
+    },
+    {
+      "source_column": "Elevation",
+      "standard_column": "elevation",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized elevation variable."
+    },
+    {
+      "source_column": "Slope",
+      "standard_column": "slope",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized slope variable."
+    },
+    {
+      "source_column": "Temperature",
+      "standard_column": "temperature",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized temperature variable."
+    },
+    {
+      "source_column": "Humidity",
+      "standard_column": "humidity",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized humidity variable."
+    },
+    {
+      "source_column": "Wind Speed",
+      "standard_column": "wind_speed",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized wind_speed variable."
+    },
+    {
+      "source_column": "Population_Density",
+      "standard_column": "population_density",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized population_density variable."
+    },
+    {
+      "source_column": "Infrastructure_Score",
+      "standard_column": "infrastructure_score",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized infrastructure_score variable."
+    },
+    {
+      "source_column": "Attraction_Score",
+      "standard_column": "attraction_score",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized attraction_score variable."
+    },
+    {
+      "source_column": "Road_Proximity",
+      "standard_column": "road_proximity",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized road_proximity variable."
+    },
+    {
+      "source_column": "Distance_to_Nearest_attraction",
+      "standard_column": "distance_to_nearest_attraction",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized distance_to_nearest_attraction variable."
+    },
+    {
+      "source_column": "Social_Media_Activity",
+      "standard_column": "social_media_activity",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized social_media_activity variable."
+    },
+    {
+      "source_column": "Sentiment_Score",
+      "standard_column": "sentiment_score",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized sentiment_score variable."
+    },
+    {
+      "source_column": "Crowd_Density(yearly)",
+      "standard_column": "tourist_demand",
+      "transformation": "Direct pass-through / standardized z-score",
+      "status": "AVAILABLE",
+      "justification": "Directly corresponds to standardized tourist_demand variable."
+    }
+  ]
+}

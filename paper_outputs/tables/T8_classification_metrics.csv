@@ -1,0 +1,3 @@
+Classifier,Accuracy,Macro_F1,Low_Count,Moderate_Count,High_Count
+Random Forest Classifier,0.9902 ± 0.0034,0.3317 ± 0.0006,3,813,4
+MLP Classifier,0.9939 ± 0.0052,0.7489 ± 0.1186,3,813,4

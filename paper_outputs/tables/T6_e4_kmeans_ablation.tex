@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{K-Means Feature Augmentation Ablation (Paired Wilcoxon Signed-Rank Test & Bootstrap 95\% CI)}
+\label{tab:e4_ablation}
+\small
+\begin{tabular}{lrrrrrrrrrrl}
+\toprule
+Model_Family & Plain_R2_Mean & Plain_R2_Std & Hybrid_R2_Mean & Hybrid_R2_Std & Delta_R2 & Bootstrap_95CI_Lower & Bootstrap_95CI_Upper & Wilcoxon_W & p_value & Cohens_d & Statistically_Significant \\
+\midrule
+Linear Regression & 1.0000 & 0.0000 & 1.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & NaN & 1.0000 & 0.0000 & No (p >= 0.05) \\
+Ridge Regression & 1.0000 & 0.0000 & 1.0000 & 0.0000 & -0.0000 & -0.0000 & -0.0000 & NaN & 1.0000 & -1.4751 & No (p >= 0.05) \\
+Random Forest & 0.8237 & 0.0020 & 0.8232 & 0.0009 & -0.0004 & -0.0033 & 0.0024 & NaN & 1.0000 & -0.2795 & No (p >= 0.05) \\
+Extra Trees & 0.8320 & 0.0019 & 0.8258 & 0.0012 & -0.0062 & -0.0093 & -0.0030 & NaN & 1.0000 & -3.8473 & No (p >= 0.05) \\
+Gradient Boosting & 0.6938 & 0.0015 & 0.6933 & 0.0012 & -0.0004 & -0.0008 & -0.0001 & NaN & 1.0000 & -0.3184 & No (p >= 0.05) \\
+ANN 64->32->1 & 0.9840 & 0.0003 & 0.9724 & 0.0007 & -0.0116 & -0.0120 & -0.0112 & NaN & 1.0000 & -19.9871 & No (p >= 0.05) \\
+ANN 128->64->32->1 & 0.9854 & 0.0028 & 0.9842 & 0.0016 & -0.0011 & -0.0024 & 0.0001 & NaN & 1.0000 & -0.4989 & No (p >= 0.05) \\
+LSTM (feature-sequence) & 0.5208 & 0.0055 & 0.5010 & 0.0493 & -0.0198 & -0.0746 & 0.0350 & NaN & 1.0000 & -0.5654 & No (p >= 0.05) \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,10 @@
+Model,Paradigm,MAE,RMSE,R2,MAPE,Derived Score (100 - MAPE),Selection Status,CV_RMSE,Selected_K,Ridge_Weight,Extra_Trees_Weight,Ridge_Alpha,Extra_Trees_Parameters
+K-Means + Extra Trees,Centralized Hybrid (ExtraTrees Ensemble),7431.878248884014,9322.326931383095,0.5499672252100022,14.943192130071605,85.05680786992839,"WINNER: Lowest MAE & RMSE, Highest R²",,,,,,
+K-Means + Ridge + Extra Trees,Centralized Hybrid (CV-weighted Ridge/Extra Trees blend),7537.955798114402,9380.33731172194,0.544348928452415,15.123790548874966,84.87620945112504,New experiment; blend and parameters selected by training-only 5-fold CV,9838.55156807787,2.0,0.1,0.9,0.1,"{'n_estimators': 300, 'min_samples_leaf': 2}"
+K-Means + Ensemble,Centralized Hybrid (Voting: RF+GB+ET),7500.036306851609,9508.66483380978,0.5317965995882734,15.10559146556103,84.89440853443897,Multi-Paradigm Voting Regressor,,,,,,
+Optimized K-Means + Random Forest,Centralized Hybrid (Tuned Random Forest),7464.277435560168,9520.982879578223,0.5305827411365616,15.004699635372898,84.9953003646271,"Tuned Subspace RF (n=500, max_features=0.7)",,,,,,
+K-Means + Gradient Boosting,Centralized Hybrid (Gradient Boosting),7425.404048575915,9571.881311665897,0.5255503895886278,14.922938245558145,85.07706175444186,"Sequential Boosting (n=200, lr=0.05)",,,,,,
+K-Means + Random Forest,Centralized Hybrid (KMeans + Random Forest),7463.403461983022,9605.24109272512,0.522237536961662,14.933942107551172,85.06605789244882,Baseline RF (Lowest MAPE & Highest Derived Score),,,,,,
+K-Means + Linear Regression,Centralized Hybrid (KMeans + Linear),9017.309174329972,11004.743616209527,0.3728732258830706,17.78931014667448,82.21068985332552,Hybrid Linear (+ΔR² Over Pure Linear),,,,,,
+Linear Regression (No Clusters),Centralized Linear (Ablation Benchmark),9072.72154438252,11108.616130791865,0.3609785979662261,17.90612316977232,82.09387683022769,Linear Baseline without Clusters,,,,,,
+FedAvg (Federated Baseline),Federated Learning (4 Regional Clients),9184.571832988193,12416.125505532891,0.2016971634115395,17.00518677383051,82.9948132261695,Baseline Standard (Privacy-Preserving),,,,,,

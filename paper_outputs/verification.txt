@@ -1,0 +1,35 @@
+=== SmartTour-STP Empirical Verification Report ===
+Generated: verify_results.py
+
+Total Checks Passed: 28
+  [PASS] T1: Exact site count (10) and record count (2010) verified.
+  [PASS] T2: Component weights sum strictly to 1.0000 across 6 components.
+  [PASS] T3: Linear Regression (Plain) R2 (1.0000 ± 0.0000) strictly matches RESULTS_FOR_WRITER.md.
+  [PASS] T3: Ridge Regression (Plain) R2 (1.0000 ± 0.0000) strictly matches RESULTS_FOR_WRITER.md.
+  [PASS] T3: Random Forest (Hybrid) R2 (0.8232 ± 0.0012) strictly matches RESULTS_FOR_WRITER.md.
+  [PASS] T3: ANN 64->32->1 (Hybrid) R2 (0.9724 ± 0.0010) strictly matches RESULTS_FOR_WRITER.md.
+  [PASS] T3: Site Mean Baseline R2 (0.2698 ± 0.0129) strictly matches RESULTS_FOR_WRITER.md.
+  [PASS] T3: Global Mean Baseline R2 (-0.0000 ± 0.0000) strictly matches RESULTS_FOR_WRITER.md.
+  [PASS] T4: Evaluated 15 models across 5 Leave-2-Sites-Out folds.
+  [PASS] T5: Site-level rank agreement on n=10 sites verified in CSV and report (Spearman rho = 1.0000, Kendall tau = 1.0000).
+  [PASS] T5b: Error injection verified across 10 scenarios (max |Delta STP| = 0.0072, min rho = 0.9879).
+  [PASS] T5c/d: Contingency tables verified: data_origin ((2, 4)) and site_name ((2, 11)).
+  [PASS] T6: Bootstrap 95% Confidence Intervals verified across 8 model families.
+  [PASS] T7: Weight sensitivity verified across all 13 perturbation scenarios.
+  [PASS] T8: Categorical classification metrics verified for RF and MLP classifiers.
+  [PASS] T9: Per-site actual vs predicted STP verified across all 10 sites.
+  [PASS] T10: Road proximity comparison verified for all 10 sites; Dassam (0.5343->0.5258) and Lodh (0.4247->0.4857) match report.
+  [PASS] T11: Component breakdown verified for all 10 sites; Lodh values (T=0.6559, I=0.1413, R=0.3201, C=0.4427, W=0.3822, STP=0.4247) strictly match report.
+  [PASS] T12 Benchmark: Site Mean Baseline R2 (0.6219 ± 0.0045) verified against report.
+  [PASS] T12 Benchmark: Global Mean Baseline R2 (-0.0008 ± 0.0006) verified against report.
+  [PASS] T12 Benchmark: Extra Trees (Plain) R2 (0.5389 ± 0.0194) verified against report.
+  [PASS] T12 Benchmark: Random Forest (Plain) R2 (0.5133 ± 0.0033) verified against report.
+  [PASS] T12 Benchmark: Gradient Boosting (Plain) R2 (0.5065 ± 0.0053) verified against report.
+  [PASS] T12 Benchmark: Linear Regression (Plain) R2 (0.3484 ± 0.0178) verified against report.
+  [PASS] T12 Ablation: Footfall prediction K-Means ablation verified across 7 model families.
+  [PASS] T12 LSO: Footfall spatial CV verified across 9 models including naive baselines.
+  [PASS] T13: Destination comparison verified: Lodh is Rank 1 popularity / Rank 10 STP; Panchghagh is Rank 10 popularity / Rank 1 STP.
+  [PASS] Geography/Footfall: Lodh exact CSV metrics verified in report (Elev=607.18 m, Slope=52.13 degrees, Road=6.55 km, Footfall=84557.0 visitors/year).
+
+Total Mismatches Detected: 0
+  None. All cited values strictly match underlying data tables.

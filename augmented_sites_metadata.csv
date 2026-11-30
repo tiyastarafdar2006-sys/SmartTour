@@ -1,0 +1,11 @@
+Site_ID,Name,District,Latitude,Longitude,Elevation_m,CC0_Carrying_Capacity,STP_Score,Data_Origin,Source_Description,Official_Documented_Footfall,Num_Records
+1,Hundru Falls,Ranchi,23.4500,85.6600,456.0,200000,0.943,original,Published paper (Bhattacharjee et al. 2026) & Kaggle Jharkhand dataset,500000 regional baseline arrivals,201
+2,Tiru Falls,Ranchi,23.6200,85.0500,530.0,175000,0.892,original,Published paper (Bhattacharjee et al. 2026) & Kaggle Jharkhand dataset,500000 regional baseline arrivals,201
+3,Sita Falls,Ranchi,23.3450,85.6150,380.0,40000,0.220,original,Published paper (Bhattacharjee et al. 2026) & Kaggle Jharkhand dataset,500000 regional baseline arrivals,201
+4,Jonha Falls,Ranchi,23.3400,85.6050,420.0,45000,0.205,original,Published paper (Bhattacharjee et al. 2026) & Kaggle Jharkhand dataset,500000 regional baseline arrivals,201
+5,Purnapani Falls,Ranchi,23.5300,85.3000,490.0,30000,0.191,original,Published paper (Bhattacharjee et al. 2026) & Kaggle Jharkhand dataset,500000 regional baseline arrivals,201
+6,Dassam Falls,Ranchi,23.1459,85.4671,297.8,45000,0.443,model_augmented,Ranchi District Administration / Jharkhand Tourism & bootstrap augmentation,Documented tourist circuit waterfall,201
+7,Panchghagh Falls,Khunti,22.9447,85.2547,550.0,38000,0.380,model_augmented,Khunti District Administration & bootstrap augmentation,Documented multi-tier cascade,201
+8,Perwaghagh Falls,Khunti,22.8356,85.1646,550.0,32000,0.320,model_augmented,Khunti District Administration & bootstrap augmentation,Documented forest gorge waterfall,201
+9,Lodh Waterfall,Latehar,23.4811,84.0195,608.0,84000,0.210,model_augmented,Latehar District Administration (Burha Ghagh) & bootstrap augmentation,84000 official annual tourist footfall,201
+10,Upper Ghaghri Waterfall,Latehar,23.4980,84.2635,650.0,54000,0.200,model_augmented,Latehar District Administration (Netarhat plateau) & bootstrap augmentation,54000 official annual tourist footfall,201

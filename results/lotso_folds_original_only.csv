@@ -1,0 +1,71 @@
+Variant,Mode,Fold,HeldOut,Model,R2,MAE,RMSE
+original_only,LTSO,0,Hundru Falls|Jonha Falls,Global Mean Baseline,-0.0009249005532412369,8184.607611316098,9712.923073410027
+original_only,LTSO,0,Hundru Falls|Jonha Falls,Simple Ridge (population + infrastructure),0.02823798797140331,8036.9321482663945,9570.379538103289
+original_only,LTSO,0,Hundru Falls|Jonha Falls,Linear Regression,0.10430869802036025,7542.0892304796635,9188.156434806244
+original_only,LTSO,0,Hundru Falls|Jonha Falls,Ridge Regression,0.10437588115863528,7542.390007820493,9187.811840212895
+original_only,LTSO,0,Hundru Falls|Jonha Falls,Random Forest,0.08496637467732193,7670.795845699521,9286.834993646402
+original_only,LTSO,0,Hundru Falls|Jonha Falls,Extra Trees,0.08174074899473271,7704.936665090682,9303.189310793236
+original_only,LTSO,0,Hundru Falls|Jonha Falls,Gradient Boosting,0.030887070496966484,7734.120061162249,9557.325916566717
+original_only,LTSO,1,Hundru Falls|Purnapani Falls,Global Mean Baseline,-0.00597389469787224,8005.556817971459,9547.132771412145
+original_only,LTSO,1,Hundru Falls|Purnapani Falls,Simple Ridge (population + infrastructure),-0.0023777963044457895,7994.479262358746,9530.053219760512
+original_only,LTSO,1,Hundru Falls|Purnapani Falls,Linear Regression,0.0663421772606767,7598.394821018747,9197.577947711505
+original_only,LTSO,1,Hundru Falls|Purnapani Falls,Ridge Regression,0.06639248208434723,7598.568467507929,9197.330164873936
+original_only,LTSO,1,Hundru Falls|Purnapani Falls,Random Forest,0.04926839336047861,7720.533707859879,9281.294920640286
+original_only,LTSO,1,Hundru Falls|Purnapani Falls,Extra Trees,0.047987114987604995,7717.109380515261,9287.546905140083
+original_only,LTSO,1,Hundru Falls|Purnapani Falls,Gradient Boosting,-0.060432490882348144,7979.776011143021,9802.1449362514
+original_only,LTSO,2,Hundru Falls|Sita Falls,Global Mean Baseline,-0.0010406899835728733,8088.200795526472,9664.03384557805
+original_only,LTSO,2,Hundru Falls|Sita Falls,Simple Ridge (population + infrastructure),0.0010095202131450431,8092.287899844971,9654.132421923554
+original_only,LTSO,2,Hundru Falls|Sita Falls,Linear Regression,0.05778029310100319,7724.278756203547,9375.807209046865
+original_only,LTSO,2,Hundru Falls|Sita Falls,Ridge Regression,0.05790591272589307,7724.15500960284,9375.182182508403
+original_only,LTSO,2,Hundru Falls|Sita Falls,Random Forest,0.0615759242502133,7751.5635952121675,9356.903434421793
+original_only,LTSO,2,Hundru Falls|Sita Falls,Extra Trees,0.054367857974039646,7756.353577626495,9392.770034975842
+original_only,LTSO,2,Hundru Falls|Sita Falls,Gradient Boosting,-0.007289641319412343,7900.7867469873845,9694.150565731625
+original_only,LTSO,3,Hundru Falls|Tiru Falls,Global Mean Baseline,-0.002148758765982528,7892.46795153016,9421.75044521879
+original_only,LTSO,3,Hundru Falls|Tiru Falls,Simple Ridge (population + infrastructure),0.01238421739419604,7825.36949911857,9353.184713328365
+original_only,LTSO,3,Hundru Falls|Tiru Falls,Linear Regression,0.1068037996675042,7215.705687641826,8894.856250536897
+original_only,LTSO,3,Hundru Falls|Tiru Falls,Ridge Regression,0.10680674747173202,7216.463572849723,8894.841572733474
+original_only,LTSO,3,Hundru Falls|Tiru Falls,Random Forest,0.09064751742174881,7361.046536652638,8974.941548178036
+original_only,LTSO,3,Hundru Falls|Tiru Falls,Extra Trees,0.0880292319336543,7299.723016343893,8987.852970820126
+original_only,LTSO,3,Hundru Falls|Tiru Falls,Gradient Boosting,-0.01200782984152049,7743.054822030236,9467.982285932354
+original_only,LTSO,4,Jonha Falls|Purnapani Falls,Global Mean Baseline,-0.0007280015447193033,8148.47617833519,9659.679243833561
+original_only,LTSO,4,Jonha Falls|Purnapani Falls,Simple Ridge (population + infrastructure),0.024430690113909637,8021.467505945679,9537.482286419705
+original_only,LTSO,4,Jonha Falls|Purnapani Falls,Linear Regression,0.06295349921537208,7789.741423697908,9347.279976990858
+original_only,LTSO,4,Jonha Falls|Purnapani Falls,Ridge Regression,0.0630928281324542,7789.164658558008,9346.585030256274
+original_only,LTSO,4,Jonha Falls|Purnapani Falls,Random Forest,0.04860575048826654,7853.621950633592,9418.569366571828
+original_only,LTSO,4,Jonha Falls|Purnapani Falls,Extra Trees,0.04715083067379511,7923.72925601483,9425.768289770618
+original_only,LTSO,4,Jonha Falls|Purnapani Falls,Gradient Boosting,-0.035926114702479195,8189.141263705891,9828.088765144508
+original_only,LTSO,5,Jonha Falls|Sita Falls,Global Mean Baseline,-0.006476818914301852,8250.02825410262,9807.76265223851
+original_only,LTSO,5,Jonha Falls|Sita Falls,Simple Ridge (population + infrastructure),0.019474011912187894,8117.017841727555,9680.496079808554
+original_only,LTSO,5,Jonha Falls|Sita Falls,Linear Regression,0.09455923059468907,7720.10723519344,9302.465795862461
+original_only,LTSO,5,Jonha Falls|Sita Falls,Ridge Regression,0.09466350762836429,7719.8190418146505,9301.930111197908
+original_only,LTSO,5,Jonha Falls|Sita Falls,Random Forest,0.06694173898414091,7840.528489403304,9443.270719177297
+original_only,LTSO,5,Jonha Falls|Sita Falls,Extra Trees,0.04194815010142017,7912.602857405603,9568.912116502723
+original_only,LTSO,5,Jonha Falls|Sita Falls,Gradient Boosting,-0.037771148924988784,8212.419783879026,9959.071615334364
+original_only,LTSO,6,Jonha Falls|Tiru Falls,Global Mean Baseline,-1.6609223327579414e-05,8038.981811017014,9545.321700384942
+original_only,LTSO,6,Jonha Falls|Tiru Falls,Simple Ridge (population + infrastructure),0.030599179846754088,7891.47086885932,9398.069547072988
+original_only,LTSO,6,Jonha Falls|Tiru Falls,Linear Regression,0.10636074885077973,7396.975294200722,9023.355773795221
+original_only,LTSO,6,Jonha Falls|Tiru Falls,Ridge Regression,0.10649592070314862,7397.020332409421,9022.673311694582
+original_only,LTSO,6,Jonha Falls|Tiru Falls,Random Forest,0.029097393749439093,7717.630035258207,9405.346427724216
+original_only,LTSO,6,Jonha Falls|Tiru Falls,Extra Trees,0.06750128897209129,7534.060090345911,9217.456213481026
+original_only,LTSO,6,Jonha Falls|Tiru Falls,Gradient Boosting,-0.08631864486842789,8207.071559991055,9948.682701482383
+original_only,LTSO,7,Purnapani Falls|Sita Falls,Global Mean Baseline,-0.001299819947911507,8055.991435900513,9611.922054871371
+original_only,LTSO,7,Purnapani Falls|Sita Falls,Simple Ridge (population + infrastructure),0.0016286706718391386,8048.325216568191,9597.855820905788
+original_only,LTSO,7,Purnapani Falls|Sita Falls,Linear Regression,0.07477169401277084,7725.7886635156565,9239.588438896259
+original_only,LTSO,7,Purnapani Falls|Sita Falls,Ridge Regression,0.07481661461385558,7725.78263412087,9239.364141335529
+original_only,LTSO,7,Purnapani Falls|Sita Falls,Random Forest,0.029387312970803214,7879.836040288821,9463.486200854262
+original_only,LTSO,7,Purnapani Falls|Sita Falls,Extra Trees,0.040917170790021884,7797.522079414601,9407.110147499478
+original_only,LTSO,7,Purnapani Falls|Sita Falls,Gradient Boosting,-0.06484129667276672,8127.986518848852,9912.212731984784
+original_only,LTSO,8,Purnapani Falls|Tiru Falls,Global Mean Baseline,-0.001841355171242176,7855.575718003144,9366.517141959792
+original_only,LTSO,8,Purnapani Falls|Tiru Falls,Simple Ridge (population + infrastructure),0.007538911333205611,7818.8232648337125,9322.56454662698
+original_only,LTSO,8,Purnapani Falls|Tiru Falls,Linear Regression,0.11486790946448944,7279.732236568156,8804.054006331506
+original_only,LTSO,8,Purnapani Falls|Tiru Falls,Ridge Regression,0.11479853769570236,7280.348722836814,8804.399006156422
+original_only,LTSO,8,Purnapani Falls|Tiru Falls,Random Forest,0.06448230557837065,7527.001875121088,9051.168664300769
+original_only,LTSO,8,Purnapani Falls|Tiru Falls,Extra Trees,0.051392450729337846,7536.965450835303,9114.271114657286
+original_only,LTSO,8,Purnapani Falls|Tiru Falls,Gradient Boosting,-0.03882643480829895,7888.2375752371345,9537.842597247083
+original_only,LTSO,9,Sita Falls|Tiru Falls,Global Mean Baseline,-0.004632862323669329,7951.765340534764,9509.227311562905
+original_only,LTSO,9,Sita Falls|Tiru Falls,Simple Ridge (population + infrastructure),0.00696782436506993,7901.051526076337,9454.165469684713
+original_only,LTSO,9,Sita Falls|Tiru Falls,Linear Regression,0.09484686784996521,7443.524523013746,9026.150451394713
+original_only,LTSO,9,Sita Falls|Tiru Falls,Ridge Regression,0.09492094163351172,7443.731953655638,9025.781113450415
+original_only,LTSO,9,Sita Falls|Tiru Falls,Random Forest,0.08016510890593709,7537.307151296255,9099.058946567411
+original_only,LTSO,9,Sita Falls|Tiru Falls,Extra Trees,0.07028256875784955,7521.471382623954,9147.807683479286
+original_only,LTSO,9,Sita Falls|Tiru Falls,Gradient Boosting,-0.007907242574430429,7877.163700532549,9524.711324491902

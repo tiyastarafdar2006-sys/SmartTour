@@ -1,0 +1,8 @@
+Model,Parameters,Selection
+Global Mean Baseline,Training-fold mean,Deterministic
+Simple Ridge,"Population_Density, Infrastructure_Score; alpha=1.0",Preset honest baseline
+Linear Regression,StandardScaler; ordinary least squares,Deterministic
+Ridge Regression,StandardScaler; alpha=1.0,"Preset, no test-fold tuning"
+Random Forest,300 trees; min_samples_leaf=2,Fixed seed and preset
+Extra Trees,300 trees; min_samples_leaf=2,Fixed seed and preset
+Gradient Boosting,200 estimators,Fixed seed and preset

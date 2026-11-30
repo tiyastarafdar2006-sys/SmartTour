@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Downstream Propagation of Upstream Footfall Demand Forecasting Errors into STP}
+\label{tab:forecast_error_injection}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Perturbation & Mean_STP & Delta_Mean_STP & MAE_vs_Base & Site_Spearman_rho & Spearman_pval & Site_Kendall_tau & Kendall_pval \\
+\midrule
+Systematic -30% & 0.4964 & -0.0072 & 0.0072 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Systematic -20% & 0.4988 & -0.0048 & 0.0048 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Systematic -10% & 0.5012 & -0.0024 & 0.0024 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Unperturbed (0%) & 0.5036 & 0.0000 & 0.0000 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Systematic +10% & 0.5060 & 0.0024 & 0.0024 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Systematic +20% & 0.5083 & 0.0047 & 0.0047 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Systematic +30% & 0.5105 & 0.0068 & 0.0068 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Stochastic Gaussian (std=10%) & 0.5036 & -0.0001 & 0.0018 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Stochastic Gaussian (std=20%) & 0.5033 & -0.0004 & 0.0038 & 1.0000 & 0.0000 & 1.0000 & 0.0000 \\
+Stochastic Gaussian (std=30%) & 0.5034 & -0.0002 & 0.0053 & 0.9879 & 0.0000 & 0.9556 & 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "random_split": "Within each site, a fixed-seed 80/20 split by permuted row index.",
+  "LOSO": "One complete site held out; repeat for every site.",
+  "LTSO": "Two complete sites held out; repeat for every pair.",
+  "cluster_bootstrap": "Not yet pooled because sklearn metrics are collected across site folds."
+}

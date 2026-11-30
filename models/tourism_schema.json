@@ -1,0 +1,87 @@
+{
+  "schema_name": "Generalized Tourism Demand & Geo-Environmental Schema",
+  "version": "2.0",
+  "description": "Standardized schema for multi-terrain tourism demand modeling (Waterfall, Hill, Coastal, Heritage).",
+  "fields": {
+    "destination": {
+      "type": "string",
+      "description": "Unique name of tourist site/destination"
+    },
+    "state": {
+      "type": "string",
+      "description": "Administrative province/state"
+    },
+    "country": {
+      "type": "string",
+      "description": "Nation (default: India)"
+    },
+    "tourism_type": {
+      "type": "string",
+      "description": "Terrain category: waterfall, hill, coastal, heritage"
+    },
+    "latitude": {
+      "type": "float",
+      "description": "Geographical latitude (degrees North)"
+    },
+    "longitude": {
+      "type": "float",
+      "description": "Geographical longitude (degrees East)"
+    },
+    "elevation": {
+      "type": "float",
+      "description": "Altitude above sea level (meters)"
+    },
+    "slope": {
+      "type": "float",
+      "description": "Terrain inclination / slope (degrees)"
+    },
+    "temperature": {
+      "type": "float",
+      "description": "Mean annual or seasonal temperature (\u00b0C)"
+    },
+    "humidity": {
+      "type": "float",
+      "description": "Relative atmospheric humidity (%)"
+    },
+    "rainfall": {
+      "type": "float",
+      "description": "Annual/monthly precipitation (mm)"
+    },
+    "infrastructure_score": {
+      "type": "float",
+      "description": "Visitor amenities rating index (0-100)"
+    },
+    "attraction_score": {
+      "type": "float",
+      "description": "Composite destination recognition score (0-1000)"
+    },
+    "road_proximity": {
+      "type": "float",
+      "description": "Distance to primary highway/road corridor (km)"
+    },
+    "distance_to_nearest_attraction": {
+      "type": "float",
+      "description": "Spatial proximity to adjacent tourist node (km)"
+    },
+    "social_media_activity": {
+      "type": "float",
+      "description": "Annual digital check-in & geotag post index"
+    },
+    "sentiment_score": {
+      "type": "float",
+      "description": "Visitor sentiment polarity (-1.0 to +1.0)"
+    },
+    "season": {
+      "type": "string",
+      "description": "Temporal season (Monsoon, Winter, Summer)"
+    },
+    "year": {
+      "type": "integer",
+      "description": "Observation year"
+    },
+    "tourist_demand": {
+      "type": "float",
+      "description": "Supervised continuous demand target (proxy visitor footfall)"
+    }
+  }
+}

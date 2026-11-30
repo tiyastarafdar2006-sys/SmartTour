@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Leave-2-Sites-Out Spatial Cross-Validation for Annual Tourist Footfall Prediction}
+\label{tab:crowd_lso}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Model & Fold 1 & Fold 2 & Fold 3 & Fold 4 & Fold 5 & Mean_R2 & Std_R2 & Mean_MAE \\
+\midrule
+ANN 64->32->1 (Plain) & -2.7768 & -0.4658 & 0.0865 & 0.0466 & -0.6927 & -0.7605 & 1.1753 & 11533.3687 \\
+Extra Trees (Plain) & -4.9523 & -0.5327 & 0.1077 & 0.1005 & -0.6745 & -1.1902 & 2.1332 & 12292.9962 \\
+Global Mean Baseline & -0.1174 & -0.8569 & -0.2472 & -0.1527 & -0.5407 & -0.3830 & 0.3129 & 11106.3419 \\
+Gradient Boosting (Plain) & -5.1540 & -0.5763 & 0.0951 & 0.0845 & -0.7189 & -1.2539 & 2.2117 & 12540.7377 \\
+Linear Regression (Plain) & -2.3008 & -0.5138 & -0.0458 & -0.1430 & -0.8700 & -0.7747 & 0.9133 & 12007.4680 \\
+Random Forest (Hybrid) & -5.3202 & -0.5280 & 0.1287 & 0.1078 & -0.6883 & -1.2600 & 2.2993 & 12359.4813 \\
+Random Forest (Plain) & -5.2637 & -0.5416 & 0.1234 & 0.1155 & -0.6754 & -1.2484 & 2.2745 & 12349.0954 \\
+Ridge Regression (Plain) & -2.3010 & -0.5138 & -0.0453 & -0.1423 & -0.8698 & -0.7744 & 0.9136 & 12006.9986 \\
+Site Mean Baseline (unseen fallback) & -0.1174 & -0.8569 & -0.2472 & -0.1527 & -0.5407 & -0.3830 & 0.3129 & 11106.3419 \\
+\bottomrule
+\end{tabular}
+\end{table}

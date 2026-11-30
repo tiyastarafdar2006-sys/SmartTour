@@ -1,0 +1,9 @@
+Model,Paradigm,MAE,RMSE,R2,MAPE,Derived Score (100 - MAPE),Selection Status
+FedAvg (Federated Baseline),Federated Learning (4 Regional Clients),9184.571832988191,12416.125505532893,0.20169716341153954,17.00518677383051,82.9948132261695,Baseline Standard (Privacy-Preserving)
+Linear Regression (No Clusters),Centralized Linear (Ablation Benchmark),9072.721544382523,11108.616130791863,0.3609785979662261,17.906123169772325,82.09387683022767,Linear Baseline without Clusters
+K-Means + Linear Regression,Centralized Hybrid (KMeans + Linear),9017.309174329972,11004.743616209527,0.3728732258830706,17.78931014667448,82.21068985332552,Hybrid Linear (+ΔR² Over Pure Linear)
+K-Means + Random Forest,Centralized Hybrid (KMeans + Random Forest),7457.171924957126,9601.180543482882,0.5226413931340146,14.923686895694996,85.076313104305,Baseline RF (Lowest MAPE & Highest Derived Score)
+Optimized K-Means + Random Forest,Centralized Hybrid (Tuned Random Forest),7464.09157621793,9521.030774497634,0.5305780183556015,15.00441313721303,84.99558686278696,"Tuned Subspace RF (n=500, max_features=0.7)"
+K-Means + Extra Trees,Centralized Hybrid (ExtraTrees Ensemble),7431.878248884015,9322.326931383095,0.5499672252100021,14.943192130071607,85.05680786992839,"WINNER: Lowest MAE & RMSE, Highest R²"
+K-Means + Gradient Boosting,Centralized Hybrid (Gradient Boosting),7515.407742526564,9662.408230636316,0.5165336531839438,15.078755679118375,84.92124432088163,"Sequential Boosting (n=200, lr=0.05)"
+K-Means + Ensemble,Centralized Hybrid (Voting: RF+GB+ET),7500.665678972094,9509.60008661853,0.5317044920026418,15.10618861347146,84.89381138652854,Multi-Paradigm Voting Regressor
